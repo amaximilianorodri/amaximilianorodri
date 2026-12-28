@@ -1,6 +1,8 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/tablero-movil.svg">
-  <img src="assets/tablero.svg" width="100%" alt="Amparito Maximiliano. Gestión de proyectos, procesos y desarrollo web. Tablero animado con tarjetas que avanzan hasta quedar hechas.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="dark-movil.svg">
+  <source media="(max-width: 600px)" srcset="light-movil.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="dark.svg">
+  <img src="light.svg" width="100%" alt="Amparito Maximiliano Rodríguez. Procesos, datos y software con IA. Una persona rema un caballito de totora sobre un mar hecho de código.">
 </picture>
 
 <p align="center">
@@ -11,7 +13,18 @@
 <a href="https://www.linkedin.com/in/amparito-maximiliano-rodriguez"><img src="assets/botones/linkedin.svg" height="42" alt="LinkedIn"></a>
 </p>
 
-Estudio Ingeniería de Sistemas e Informática y hago mis prácticas en el sistema de inventario de **JMP PINGUS**. Me gusta ordenar una idea, convertirla en tareas claras y también construirla: por eso me muevo entre la **gestión de proyectos** y el **código**.
+Me interesa entender por qué un proceso se traba y construir algo que lo haga más simple. Hoy lo hago en mis prácticas, desarrollando el sistema de inventario de **JMP PINGUS**, y en proyectos de equipo sobre educación y seguridad ciudadana. Estudio Ingeniería de Sistemas e Informática en la **UTP, Trujillo**, y me muevo entre la gestión de proyectos, los datos y el código.
+
+<a name="areas"></a>
+
+## <img src="assets/iconos/layers.svg" width="28" height="28" align="absmiddle" alt=""> En qué me enfoco
+
+| | Área | De qué se trata |
+| :---: | --- | --- |
+| <img src="assets/iconos/kanban.svg" width="28" height="28" align="absmiddle" alt=""> | **Gestión de proyectos** | Procesos, planificación y trabajo en equipo |
+| <img src="assets/iconos/code-xml.svg" width="28" height="28" align="absmiddle" alt=""> | **Software** | Aplicaciones web, análisis de sistemas y bases de datos |
+| <img src="assets/iconos/chart-column.svg" width="28" height="28" align="absmiddle" alt=""> | **Business Intelligence** | Análisis y visualización de datos para decidir mejor |
+| <img src="assets/iconos/bot.svg" width="28" height="28" align="absmiddle" alt=""> | **IA aplicada** | Automatizar, investigar y revisar con herramientas de IA |
 
 <a name="gestion"></a>
 
@@ -135,7 +148,7 @@ HTML · CSS · JavaScript
 
 Simulaciones e historias interactivas para entrenar habilidades antes de necesitarlas. Trabajé en la propuesta y el prototipo.
 
-**[Abrir prototipo en Figma](https://www.figma.com/make/PEM0hl8lFPZMcPFT7gFbYG/Next-steps-discussion)**
+**[Abrir sitio](https://lifexperience.vercel.app)** · **[Prototipo en Figma](https://www.figma.com/make/PEM0hl8lFPZMcPFT7gFbYG/Next-steps-discussion)**
 
 </details>
 
@@ -146,6 +159,7 @@ Simulaciones e historias interactivas para entrenar habilidades antes de necesit
 | | Proyecto | Qué es | Mi aporte |
 | --- | --- | --- | --- |
 | <img src="assets/iconos/package.svg" width="24" height="24" align="absmiddle" alt=""> | [**JMP PINGUS**](docs/jmp.md) | Inventario de una empresa (código privado) | Solicitudes, devoluciones, PDF y datos |
+| <img src="assets/iconos/users.svg" width="24" height="24" align="absmiddle" alt=""> | **PIGUSISTENCIA** | Asistencia y turnos (código privado) | Desarrollo en equipo |
 | <img src="assets/iconos/map-pin.svg" width="24" height="24" align="absmiddle" alt=""> | [**Alerta Trujillo**](https://github.com/SebastianHDC/Alerta-Trujillo) | Incidencias urbanas | Portal, app instalable e integración |
 | <img src="assets/iconos/heart-handshake.svg" width="24" height="24" align="absmiddle" alt=""> | [**ASHAKids**](https://github.com/sromansilva/ashakids-platform) | Apoyo al lenguaje infantil | Idea, diseño y juegos |
 | <img src="assets/iconos/brain.svg" width="24" height="24" align="absmiddle" alt=""> | [**MirrorMind**](https://github.com/amaximilianorodri/MirrorMind) | Bienestar emocional, prototipo | Configuración inicial en Azure Pipelines |
@@ -154,6 +168,21 @@ Simulaciones e historias interactivas para entrenar habilidades antes de necesit
 | <img src="assets/iconos/school.svg" width="24" height="24" align="absmiddle" alt=""> | [**ProyectoHeDe**](https://github.com/j3zkills/ProyectoHeDe) | Página web para un colegio | Cambios de contenido e integración |
 
 **<img src="assets/iconos/lightbulb.svg" width="20" height="20" align="absmiddle" alt=""> Ideas que llevé a prototipo:** [MANKA+](https://www.figma.com/proto/E2MQIJzdnrB3AHdduSVq4r/Manka-3.0?node-id=22-2&starting-point-node-id=22%3A2), para organizar ollas comunes, y [LOOKMI](https://www.figma.com/make/QWhvi0W8B2Do0OfQGDDvJZ/Idea-Development-Support), para probar estilos en el avatar de tu mascota.
+
+<a name="ia"></a>
+
+## <img src="assets/iconos/sparkles.svg" width="28" height="28" align="absmiddle" alt=""> Cómo uso la inteligencia artificial
+
+Trabajo con **Claude** y **ChatGPT** como herramientas. No entreno modelos propios: uso los que existen para avanzar mejor, y reviso lo que devuelven.
+
+| | La uso para |
+| :---: | --- |
+| <img src="assets/iconos/search.svg" width="24" height="24" align="absmiddle" alt=""> | Analizar un problema e investigar tecnologías |
+| <img src="assets/iconos/clipboard-list.svg" width="24" height="24" align="absmiddle" alt=""> | Planificar un proyecto y ordenar sus tareas |
+| <img src="assets/iconos/code-xml.svg" width="24" height="24" align="absmiddle" alt=""> | Desarrollar y automatizar tareas repetitivas |
+| <img src="assets/iconos/target.svg" width="24" height="24" align="absmiddle" alt=""> | Auditar procesos, código y documentos |
+
+**<img src="assets/iconos/graduation-cap.svg" width="20" height="20" align="absmiddle" alt=""> Formación:** Prompting Responsable · Microsoft, Founderz y Santander, 2026
 
 <a name="reto"></a>
 
@@ -205,13 +234,20 @@ Cumples la fecha, pero el cliente recibe algo que ya no le sirve del todo. **Pru
 
 ## <img src="assets/iconos/wrench.svg" width="28" height="28" align="absmiddle" alt=""> Herramientas
 
-**Gestionar y diseñar**
+**Programación**<br>
+<img src="assets/herramientas/python.svg" height="36" alt="Python"> <img src="assets/herramientas/typescript.svg" height="36" alt="TypeScript"> <img src="assets/herramientas/javascript.svg" height="36" alt="JavaScript"> <img src="assets/herramientas/react.svg" height="36" alt="React"> <img src="assets/herramientas/tailwind.svg" height="36" alt="Tailwind CSS"> <img src="assets/herramientas/html.svg" height="36" alt="HTML"> <img src="assets/herramientas/css.svg" height="36" alt="CSS">
 
+**Bases de datos**<br>
+<img src="assets/herramientas/sqlserver.svg" height="36" alt="SQL Server"> <img src="assets/herramientas/postgresql.svg" height="36" alt="PostgreSQL"> <img src="assets/herramientas/supabase.svg" height="36" alt="Supabase">
+
+**Desarrollo y despliegue**<br>
+<img src="assets/herramientas/git.svg" height="36" alt="Git"> <img src="assets/herramientas/github.svg" height="36" alt="GitHub"> <img src="assets/herramientas/vercel.svg" height="36" alt="Vercel">
+
+**Gestión y diseño**<br>
 <img src="assets/herramientas/scrum.svg" height="36" alt="Scrum"> <img src="assets/herramientas/bpmn.svg" height="36" alt="BPMN"> <img src="assets/herramientas/trello.svg" height="36" alt="Trello"> <img src="assets/herramientas/notion.svg" height="36" alt="Notion"> <img src="assets/herramientas/figma.svg" height="36" alt="Figma">
 
-**Construir**
-
-<img src="assets/herramientas/react.svg" height="36" alt="React"> <img src="assets/herramientas/typescript.svg" height="36" alt="TypeScript"> <img src="assets/herramientas/javascript.svg" height="36" alt="JavaScript"> <img src="assets/herramientas/tailwind.svg" height="36" alt="Tailwind CSS"> <img src="assets/herramientas/html.svg" height="36" alt="HTML"> <img src="assets/herramientas/css.svg" height="36" alt="CSS"> <img src="assets/herramientas/postgresql.svg" height="36" alt="PostgreSQL"> <img src="assets/herramientas/supabase.svg" height="36" alt="Supabase"> <img src="assets/herramientas/git.svg" height="36" alt="Git"> <img src="assets/herramientas/github.svg" height="36" alt="GitHub">
+**IA**<br>
+<img src="assets/herramientas/claude.svg" height="36" alt="Claude"> <img src="assets/herramientas/chatgpt.svg" height="36" alt="ChatGPT">
 
 ---
 
