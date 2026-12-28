@@ -50,7 +50,7 @@ Cinco aventuras donde conecto tecnología, creatividad y propósito. Las ilustra
 <p><img src="assets/anime/stickers/laptop.png" width="44" height="44" alt="Doraemon con su laptop"> <strong>01 · JMP PINGUS</strong></p>
 <p>Prácticas actuales: participo en el frontend, backend y la lógica de datos del sistema de inventario.</p>
 <p><img src="assets/anime/badges/react.svg" height="22" width="57" alt="React"> <img src="assets/anime/badges/typescript.svg" height="22" width="84" alt="TypeScript"> <img src="assets/anime/badges/tailwind.svg" height="22" width="96" alt="Tailwind CSS"> <img src="assets/anime/badges/supabase.svg" height="22" width="79" alt="Supabase"> <img src="assets/anime/badges/postgresql.svg" height="22" width="122" alt="PostgreSQL / SQL"> <img src="assets/anime/badges/pdf-lib.svg" height="22" width="64" alt="pdf-lib"><br><img src="assets/anime/badges/git.svg" height="22" width="43" alt="Git"> <img src="assets/anime/badges/github.svg" height="22" width="66" alt="GitHub"></p>
-<p><strong><a href="https://github.com/luisteransaucedo18-coder/JMP-PINGUS-INVENTARIO">↗ Repositorio</a> · <a href="docs/jmp.md">Mi participación →</a></strong></p>
+<p><strong><a href="docs/jmp.md">Mi participación →</a></strong></p>
 
 </td>
 <td width="50%" valign="top">
@@ -71,7 +71,7 @@ Cinco aventuras donde conecto tecnología, creatividad y propósito. Las ilustra
 
 <p><img src="assets/anime/stickers/puerta.png" width="44" height="44" alt="Doraemon en una puerta dimensional"> <strong>03 · LifeXperience</strong></p>
 <p>Simulaciones educativas, historias interactivas y gamificación. Mi participación: propuesta y prototipo en Figma Make.</p>
-<p><img src="assets/anime/badges/figma.svg" height="22" width="60" alt="Figma"><br><sub>Prototipo. Integración de backend no verificada.</sub></p>
+<p><img src="assets/anime/badges/figma.svg" height="22" width="60" alt="Figma"><br><sub>Prototipo interactivo.</sub></p>
 <p><strong><a href="https://www.figma.com/make/PEM0hl8lFPZMcPFT7gFbYG/Next-steps-discussion">↗ Ver prototipo</a> · <a href="docs/lifexperience.md">Ver caso →</a></strong></p>
 
 </td>
@@ -80,7 +80,7 @@ Cinco aventuras donde conecto tecnología, creatividad y propósito. Las ilustra
 <a href="https://github.com/amaximilianorodri/MirrorMind"><img src="assets/anime/proyecto-mirrormind.png" width="100%" alt="04 · MirrorMind"></a>
 
 <p><img src="assets/anime/stickers/saludo.png" width="44" height="44" alt="Doraemon saludando"> <strong>04 · MirrorMind</strong></p>
-<p>Exploración de interfaces y análisis emocional. Varias vistas son simulaciones; revisión técnica pendiente, sin atribuir validez clínica.</p>
+<p>Prototipo académico en equipo que explora el análisis emocional por voz y rostro. Algunas vistas son simulaciones y no tiene validez clínica.</p>
 <p><img src="assets/anime/badges/react.svg" height="22" width="57" alt="React"> <img src="assets/anime/badges/typescript.svg" height="22" width="84" alt="TypeScript"></p>
 <p><strong><a href="https://github.com/amaximilianorodri/MirrorMind">↗ Explorar repositorio</a></strong></p>
 
@@ -93,7 +93,7 @@ Cinco aventuras donde conecto tecnología, creatividad y propósito. Las ilustra
 
 <p><img src="assets/anime/stickers/astronauta.png" width="44" height="44" alt="Doraemon astronauta en pixel art"> <strong>05 · GAMELAB 4.0</strong></p>
 <p>NeuroEcho, creado con mi equipo. Participé en distintas tareas y en el diseño de la propuesta del juego.</p>
-<p><img src="assets/anime/badges/godot.svg" height="22" width="61" alt="Godot"><br><sub>Proyecto sobre Threadbare. Créditos de Endless conservados; mi aporte confirmado es el diseño de la propuesta.</sub></p>
+<p><img src="assets/anime/badges/godot.svg" height="22" width="61" alt="Godot"><br><sub>Proyecto sobre Threadbare. Créditos de Endless conservados; mi aporte es el diseño de la propuesta.</sub></p>
 <p><strong><a href="https://github.com/Game-Lab-4-0-UTP-Group-7-Team-2/threadbare">↗ Repositorio del equipo</a> · <a href="docs/gamelab.md">Ver caso →</a></strong></p>
 
 </td>
@@ -118,7 +118,7 @@ Mis cambios incluyen calendario, anuncios y login. Prototipo con datos estático
 
 [Repositorio ↗](https://github.com/sromansilva/UTPLiteApp) · [Mi participación →](docs/utpliteapp.md)
 
-También participé en [ProyectoHeDe](https://github.com/j3zkills/ProyectoHeDe), un sitio institucional estático; el aporte detallado sigue pendiente de precisar.
+También participé en [ProyectoHeDe](https://github.com/j3zkills/ProyectoHeDe), un sitio institucional estático.
 
 </details>
 
@@ -157,15 +157,12 @@ Me interesa participar en proyectos donde pueda combinar tecnología, creativida
 
 ## Actividad de GitHub
 
-**Actividad y evidencia de colaboración.** GitHub muestra el calendario oficial debajo del perfil. Aquí conservo estadísticas de repositorios y lenguajes, y enlaces a mis aportes; los commits pendientes de atribución se documentan por separado.
+Algunos de mis aportes en proyectos de equipo. Estadísticas al 13 de octubre de 2026.
 
-**Datos consultados el 13 de octubre de 2026.** Las estadísticas son instantáneas, no datos en vivo.
+- **ASHAKids:** [landing](https://github.com/sromansilva/ashakids-platform/commit/5dacd55).
+- **UTPLiteApp:** [calendario Android](https://github.com/sromansilva/UTPLiteApp/commit/d2b4dc3) (2025).
 
-- **ASHAKids:** [landing vinculada a mi cuenta](https://github.com/sromansilva/ashakids-platform/commit/5dacd55), en una línea de desarrollo distinta de `main`.
-- **JMP:** [cambios de autoría confirmada](https://github.com/luisteransaucedo18-coder/JMP-PINGUS-INVENTARIO/commit/b316269), pendientes de vinculación automática a mi cuenta.
-- **UTPLiteApp:** [calendario Android](https://github.com/sromansilva/UTPLiteApp/commit/d2b4dc3), vinculado a mi cuenta y fechado en 2025.
-
-[Actividad oficial actual](https://github.com/amaximilianorodri?tab=overview) · [Auditoría y soluciones](docs/AUDITORIA_CONTRIBUCIONES.md) · [Datos y alcance](assets/actividad/datos.json)
+[Actividad oficial actual](https://github.com/amaximilianorodri?tab=overview)
 
 ![Resumen de repositorios públicos propios y estrellas, sin sumar la actividad de equipos.](assets/actividad/resumen.svg)
 

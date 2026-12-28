@@ -29,4 +29,4 @@ Los paneles conservan el fondo azul profundo y el texto claro. Se reserva espaci
 
 Se comprueban carga de imágenes, anclas y lectura a 1200, 390 y 320 píxeles, el modo claro y la alternativa estática para movimiento reducido. Se mantienen las estadísticas y la documentación original.
 
-[Volver al perfil](../README.md) · [Refinamiento oscuro anterior](REFINAMIENTO_DARK.md)
+[Volver al perfil](../README.md)

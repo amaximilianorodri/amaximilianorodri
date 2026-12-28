@@ -8,9 +8,9 @@ Las tarjetas actuales usan seis [escenas distintas y un laboratorio animado](ESC
 
 Los [iconos y detalles de Doraemon](ICONOS_DORAEMON.md) añaden etiquetas SVG con logotipos y stickers transparentes. `tools/anime.py` necesita el atlas conservado en `assets/anime/stickers/atlas-original.png` y los logotipos de `assets/logos/tecnologias/`; no requiere volver a generar imágenes ni descargarlas al ejecutarlo.
 
-La iteración actual adapta los paneles al modo oscuro y limita los destacados a cinco proyectos. Consulta el [refinamiento oscuro](REFINAMIENTO_DARK.md). Las tecnologías se mantienen dentro de las tarjetas del README; al editarlas, actualiza también sus etiquetas locales si corresponde. `python tools/verificar_anime.py` prepara ahora la vista previa oscura por defecto.
+La iteración actual adapta los paneles al modo oscuro y limita los destacados a cinco proyectos. Las tecnologías se mantienen dentro de las tarjetas del README; al editarlas, actualiza también sus etiquetas locales si corresponde. `python tools/verificar_anime.py` prepara ahora la vista previa oscura por defecto.
 
-El rediseño local del 14 de octubre de 2026 usa `assets/anime/`. Ejecuta `python tools/anime.py` para regenerar sus paneles y `python tools/verificar_anime.py` para validar rutas y crear `preview/README.html`. Consulta el [informe del rediseño](REDISENO_ANIME.md). Las instrucciones cyberpunk que siguen se conservan como historial y no regeneran el diseño actual.
+El rediseño local del 14 de octubre de 2026 usa `assets/anime/`. Ejecuta `python tools/anime.py` para regenerar sus paneles y `python tools/verificar_anime.py` para validar rutas y crear `preview/README.html`. Las instrucciones cyberpunk que siguen se conservan como historial y no regeneran el diseño actual.
 
 ## Actualizar la actividad
 
@@ -50,10 +50,7 @@ Los contactos deben estar confirmados. Las insignias identifican herramientas, n
 
 Comprueba rutas, anclas y renderizado en escritorio y móvil. Activa movimiento reducido y verifica las alternativas estáticas. Revisa el diff antes de publicar.
 
-La primera versión publicada está en el commit `e79f601`. Esta revisión se prepara en `codex/cyberpunk-profile`, conservando la versión anterior como referencia. No reescribas commits de proyectos colaboradores para modificar el calendario: utiliza las soluciones de la [auditoría](AUDITORIA_CONTRIBUCIONES.md).
 
 [Volver al perfil](../README.md)
 
-La segunda pasada visual se prepara en `codex/refine-cyberpunk-profile`, partiendo de la versión publicada `9faae28`. El informe de [refinamiento](REFINAMIENTO_VISUAL.md) recoge comprobaciones y límites. La publicación de esta revisión fue autorizada por la autora el 13 de octubre de 2026.
 
-La reorganización de proyectos se prepara sobre ese refinamiento en `codex/project-categories`. Consulta [su informe](PROYECTOS_REORGANIZADOS.md). La autora autorizó publicar ambas revisiones el 13 de octubre de 2026.

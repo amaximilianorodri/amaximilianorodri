@@ -6,7 +6,7 @@ Como practicante, participo actualmente en el desarrollo del sistema de inventar
 
 ## Propósito
 
-JMP-PINGUS-INVENTARIO es un proyecto colaborativo orientado a organizar materiales y procesos operativos. Esta presentación describe mi experiencia de desarrollo y las funciones observables en el código público, sin reproducir información empresarial, datos de usuarios o capturas de operaciones.
+JMP-PINGUS-INVENTARIO es un proyecto colaborativo orientado a organizar materiales y procesos operativos. Esta presentación describe mi experiencia de desarrollo y las funciones principales del sistema, sin reproducir información empresarial, datos de usuarios o capturas de operaciones.
 
 ## Funciones identificadas
 
@@ -22,13 +22,7 @@ El repositorio incluye pruebas automatizadas. Su existencia no equivale a afirma
 
 Participé en distintas iteraciones del frontend y backend. Mis aportes incluyen cambios en solicitudes, devoluciones, documentos PDF y perfiles, además de ajustes en servicios y lógica de datos.
 
-Estos cambios permiten consultar parte de ese trabajo:
-
-- [Flujo de solicitudes, PDF y devoluciones](https://github.com/luisteransaucedo18-coder/JMP-PINGUS-INVENTARIO/commit/b316269).
-- [Presentación del PDF de materiales](https://github.com/luisteransaucedo18-coder/JMP-PINGUS-INVENTARIO/commit/128070e).
-- [Ajustes del perfil](https://github.com/luisteransaucedo18-coder/JMP-PINGUS-INVENTARIO/commit/d5b2363).
-
-Confirmé que esos commits firmados con mi nombre son míos. Algunos no aparecen vinculados automáticamente a mi cuenta de GitHub. Esta participación no implica autoría exclusiva de la arquitectura ni de todo el proyecto.
+El repositorio es privado porque pertenece a la empresa, por lo que aquí solo resumo mi participación. No implica autoría exclusiva de la arquitectura ni de todo el proyecto.
 
 ## Arquitectura y tecnologías
 
@@ -48,4 +42,4 @@ El desarrollo es colaborativo. El historial del repositorio distingue las contri
 
 Esta página es un caso de estudio propio y resumido; no reemplaza ni modifica la documentación del repositorio empresarial. Cualquier futura captura o ampliación con detalles de operación deberá contar con la autorización correspondiente.
 
-[Repositorio público](https://github.com/luisteransaucedo18-coder/JMP-PINGUS-INVENTARIO) · [Volver al perfil](../README.md)
+[Volver al perfil](../README.md)
