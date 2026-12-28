@@ -1,182 +1,180 @@
-<!-- AMPI.EXE · Diseño anime retrofuturista. El texto de las tarjetas también existe debajo de cada imagen. -->
-<p align="center"><a href="https://www.linkedin.com/in/amparito-maximiliano-rodriguez"><img src="assets/anime/barra-linkedin.svg" width="49%" alt="LinkedIn · Conectemos"></a> <a href="https://github.com/amaximilianorodri?tab=repositories"><img src="assets/anime/barra-github.svg" width="49%" alt="GitHub · Mis proyectos"></a></p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/cabecera-movil-oscuro.svg">
+  <source media="(max-width: 600px)" srcset="assets/cabecera-movil-claro.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cabecera-oscuro.svg">
+  <img src="assets/cabecera-claro.svg" width="100%" alt="Amparito Maximiliano. Convierto procesos en sistemas que la gente puede usar. Diagrama animado: necesidad, proceso, prototipo, revisión y sistema.">
+</picture>
 
-<img src="assets/anime/banner.png" width="100%" alt="AMPI.EXE. Un futuro mejor también se construye con pequeñas ideas. Doraemon, un escritorio tecnológico, ciudad futurista y puerta dimensional.">
+Estudio Ingeniería de Sistemas e Informática y hago mis prácticas desarrollando el sistema de inventario de **JMP PINGUS**. Me interesa el punto donde se juntan los procesos, el diseño y el código: entender cómo trabaja la gente antes de construirle una herramienta.
 
-<p align="center"><a href="#sobre-mi">💙 Sobre mí</a> · <a href="#proyectos-destacados">📂 Proyectos</a> · <a href="#laboratorio-de-aventuras">🌟 Aventuras</a> · <a href="#herramientas-y-tecnologias">🧰 Herramientas</a> · <a href="#actividad-de-github">✨ Actividad</a></p>
+**[LinkedIn](https://www.linkedin.com/in/amparito-maximiliano-rodriguez)** · **[Proyectos](#proyectos)** · **[Mini reto](#mini-reto)** · **[Herramientas](#herramientas)**
 
-<a name="sobre-mi"></a>
-
-## Sobre mí
-
-<table>
-<tr>
-<td width="29%" valign="top">
-
-<img src="assets/anime/identidad.png" width="100%" alt="AMPI.EXE. Ideas del futuro, soluciones de hoy. Estudiante de Ingeniería de Sistemas e Informática. Desarrollo, gestión, diseño, innovación e impacto social.">
-
-<a href="https://github.com/amaximilianorodri">@amaximilianorodri</a>
-
-<br><br>
-<img src="assets/anime/sobre-mi.png" width="100%" alt="Sobre mí: me encanta aprender, crear y organizar proyectos que conecten personas, ideas y oportunidades.">
-
-</td>
-<td width="71%" valign="top">
-
-<img src="assets/anime/hola.png" width="100%" alt="¡Hola! Soy AMPI. Me gusta entender una necesidad, darle forma a una idea y colaborar para construir una solución. Tecnología, personas, creatividad y propósito.">
-
-<strong>Estudiante de Ingeniería de Sistemas e Informática.</strong><br>
-Combino desarrollo, diseño de interfaces, análisis de procesos y organización de proyectos. Impulsé EduKids, que evolucionó hacia ASHAKids desde una experiencia familiar.
-
-<br><br>
-<img src="assets/anime/aventura.webp" width="100%" alt="Ilustración decorativa anime: Doraemon, nubes, ciudad del futuro y una puerta rosa hacia nuevas aventuras.">
-
-</td>
-</tr>
-</table>
-
-<a name="proyectos-destacados"></a>
-
-## Proyectos destacados
-
-Cinco aventuras donde conecto tecnología, creatividad y propósito. Las ilustraciones son decorativas; los casos enlazados conservan el contexto y los créditos.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<a href="docs/jmp.md"><img src="assets/anime/proyecto-jmp.png" width="100%" alt="01 · JMP PINGUS"></a>
-
-<p><img src="assets/anime/stickers/laptop.png" width="44" height="44" alt="Doraemon con su laptop"> <strong>01 · JMP PINGUS</strong></p>
-<p>Prácticas actuales: participo en el frontend, backend y la lógica de datos del sistema de inventario.</p>
-<p><img src="assets/anime/badges/react.svg" height="22" width="57" alt="React"> <img src="assets/anime/badges/typescript.svg" height="22" width="84" alt="TypeScript"> <img src="assets/anime/badges/tailwind.svg" height="22" width="96" alt="Tailwind CSS"> <img src="assets/anime/badges/supabase.svg" height="22" width="79" alt="Supabase"> <img src="assets/anime/badges/postgresql.svg" height="22" width="122" alt="PostgreSQL / SQL"> <img src="assets/anime/badges/pdf-lib.svg" height="22" width="64" alt="pdf-lib"><br><img src="assets/anime/badges/git.svg" height="22" width="43" alt="Git"> <img src="assets/anime/badges/github.svg" height="22" width="66" alt="GitHub"></p>
-<p><strong><a href="docs/jmp.md">Mi participación →</a></strong></p>
-
-</td>
-<td width="50%" valign="top">
-
-<a href="docs/ashakids.md"><img src="assets/anime/proyecto-ashakids.png" width="100%" alt="02 · EduKids → ASHAKids"></a>
-
-<p><img src="assets/anime/stickers/dorayaki.png" width="44" height="44" alt="Doraemon sonriente con un dorayaki"> <strong>02 · EduKids → ASHAKids</strong></p>
-<p>Una idea nacida al acompañar a mis hermanitos, que creció en equipo. Mi aporte: idea original y trabajo principalmente en la landing.</p>
-<p><strong>EduKids</strong><br><img src="assets/anime/badges/html.svg" height="22" width="60" alt="HTML"> <img src="assets/anime/badges/css.svg" height="22" width="48" alt="CSS"> <img src="assets/anime/badges/javascript.svg" height="22" width="80" alt="JavaScript"><br><strong>ASHAKids · interfaz</strong><br><img src="assets/anime/badges/react.svg" height="22" width="57" alt="React"> <img src="assets/anime/badges/typescript.svg" height="22" width="84" alt="TypeScript"><br><strong>Backend del equipo</strong><br><img src="assets/anime/badges/python.svg" height="22" width="66" alt="Python"> <img src="assets/anime/badges/fastapi.svg" height="22" width="66" alt="FastAPI"> <img src="assets/anime/badges/postgresql.svg" height="22" width="122" alt="PostgreSQL / SQL"><br><sub>Implementación colaborativa; no se atribuye exclusivamente a mí.</sub></p>
-<p><strong><a href="https://amaximilianorodri.github.io/EduKids/">↗ Demo inicial</a> · <a href="https://github.com/sromansilva/ashakids-platform/tree/dev">ASHAKids →</a> · <a href="docs/ashakids.md">Ver caso →</a></strong></p>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="docs/lifexperience.md"><img src="assets/anime/proyecto-lifexperience.png" width="100%" alt="03 · LifeXperience"></a>
-
-<p><img src="assets/anime/stickers/puerta.png" width="44" height="44" alt="Doraemon en una puerta dimensional"> <strong>03 · LifeXperience</strong></p>
-<p>Simulaciones educativas, historias interactivas y gamificación. Mi participación: propuesta y prototipo en Figma Make.</p>
-<p><img src="assets/anime/badges/figma.svg" height="22" width="60" alt="Figma"><br><sub>Prototipo interactivo.</sub></p>
-<p><strong><a href="https://www.figma.com/make/PEM0hl8lFPZMcPFT7gFbYG/Next-steps-discussion">↗ Ver prototipo</a> · <a href="docs/lifexperience.md">Ver caso →</a></strong></p>
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/amaximilianorodri/MirrorMind"><img src="assets/anime/proyecto-mirrormind.png" width="100%" alt="04 · MirrorMind"></a>
-
-<p><img src="assets/anime/stickers/saludo.png" width="44" height="44" alt="Doraemon saludando"> <strong>04 · MirrorMind</strong></p>
-<p>Prototipo académico en equipo que explora el análisis emocional por voz y rostro. Algunas vistas son simulaciones y no tiene validez clínica.</p>
-<p><img src="assets/anime/badges/react.svg" height="22" width="57" alt="React"> <img src="assets/anime/badges/typescript.svg" height="22" width="84" alt="TypeScript"></p>
-<p><strong><a href="https://github.com/amaximilianorodri/MirrorMind">↗ Explorar repositorio</a></strong></p>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="docs/gamelab.md"><img src="assets/anime/proyecto-gamelab.png" width="100%" alt="05 · GAMELAB 4.0"></a>
-
-<p><img src="assets/anime/stickers/astronauta.png" width="44" height="44" alt="Doraemon astronauta en pixel art"> <strong>05 · GAMELAB 4.0</strong></p>
-<p>NeuroEcho, creado con mi equipo. Participé en distintas tareas y en el diseño de la propuesta del juego.</p>
-<p><img src="assets/anime/badges/godot.svg" height="22" width="61" alt="Godot"><br><sub>Proyecto sobre Threadbare. Créditos de Endless conservados; mi aporte es el diseño de la propuesta.</sub></p>
-<p><strong><a href="https://github.com/Game-Lab-4-0-UTP-Group-7-Team-2/threadbare">↗ Repositorio del equipo</a> · <a href="docs/gamelab.md">Ver caso →</a></strong></p>
-
-</td>
-<td width="50%" valign="top">
-<img src="assets/anime/frase.png" width="100%" alt="Next Adventure. Doraemon astronauta en pixel art, estrellas y ciudad nocturna. No se trata de ser el mejor, sino de ser una mejor versión de ti cada día. Pequeños pasos, nuevas aventuras.">
-</td>
-</tr>
-</table>
+## ¿Qué te trae por aquí?
 
 <details>
-<summary><strong>Otra experiencia · UTPLiteApp</strong></summary>
+<summary><strong>Busco a alguien para mi equipo</strong></summary>
+<br>
 
-<a href="docs/utpliteapp.md"><img src="assets/anime/proyecto-utpliteapp.png" width="420" alt="UTPLiteApp · Prototipo académico Android, desarrollado en equipo."></a>
-
-**UTPLiteApp · Desarrollo colaborativo Android**
-
-<img src="assets/anime/stickers/volando.png" width="60" height="60" alt="Doraemon volando con su gorrocóptero">
-
-Mis cambios incluyen calendario, anuncios y login. Prototipo con datos estáticos y acceso de demostración.
-
-<img src="assets/anime/badges/kotlin.svg" height="22" width="59" alt="Kotlin"> <img src="assets/anime/badges/java.svg" height="22" width="50" alt="Java"> <img src="assets/anime/badges/xml.svg" height="22" width="52" alt="XML"> <img src="assets/anime/badges/git.svg" height="22" width="43" alt="Git"> <img src="assets/anime/badges/github.svg" height="22" width="66" alt="GitHub">
-
-[Repositorio ↗](https://github.com/sromansilva/UTPLiteApp) · [Mi participación →](docs/utpliteapp.md)
-
-También participé en [ProyectoHeDe](https://github.com/j3zkills/ProyectoHeDe), un sitio institucional estático.
+- **Ahora:** prácticas en desarrollo de sistemas, con frontend, backend y lógica de datos.
+- **Aporto:** análisis de procesos, prototipos en Figma y desarrollo web con React y Supabase.
+- **Para empezar:** mira [Alerta Trujillo](#proyectos), mi proyecto público más completo.
+- **Hablemos:** escríbeme por [LinkedIn](https://www.linkedin.com/in/amparito-maximiliano-rodriguez).
 
 </details>
 
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/anime/separador.png"><img src="assets/anime/separador.gif" width="100%" alt="Estrellas flotantes y una puerta dimensional rosa; animación breve de tres segundos."></picture>
-
-<a name="laboratorio-de-aventuras"></a>
-
-## Laboratorio de aventuras
-
-Un vuelo de ideas, una puerta a lo nuevo y una aventura por crear. 💙
-
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/anime/animaciones/laboratorio.png"><img src="assets/anime/animaciones/laboratorio.gif" width="100%" alt="Doraemon flota con su gorrocóptero, una puerta dimensional brilla suavemente y un astronauta explora entre estrellas. Tres escenas decorativas animadas."></picture>
-
-<p align="center"><a href="assets/anime/animaciones/laboratorio.png">Ver la escena sin movimiento</a></p>
-
-<a name="herramientas-y-tecnologias"></a>
-
-## Herramientas y tecnologías
-
-<img src="assets/anime/herramientas.svg" width="100%" alt="Cuadrícula de herramientas: JavaScript, TypeScript, React, HTML, CSS, Supabase, Git, GitHub, Figma y Godot.">
-
-Herramientas que acompañan mis proyectos y mi aprendizaje. Las etiquetas de cada tarjeta indican dónde las utilizo.
-
-<table><tr>
-<td width="50%" valign="top"><img src="assets/anime/enfoque.png" width="100%" alt="Mi enfoque: soluciones, gestión, diseño, trabajo en equipo e impacto social."></td>
-<td width="50%" valign="top"><img src="assets/anime/actualmente.png" width="100%" alt="Actualmente: estudiando Ingeniería de Sistemas e Informática y participando en JMP PINGUS."></td>
-</tr></table>
-
-### Mi próxima aventura
-
-Me interesa participar en proyectos donde pueda combinar tecnología, creatividad y organización para transformar ideas en soluciones útiles, colaborar con equipos multidisciplinarios y contribuir a la mejora de procesos.
-
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/anime/separador.png"><img src="assets/anime/separador.gif" width="100%" alt="Estrellas flotantes y una puerta dimensional rosa; animación breve de tres segundos."></picture>
-
-<a name="actividad-de-github"></a>
-
-## Actividad de GitHub
-
-Algunos de mis aportes en proyectos de equipo. Estadísticas al 13 de octubre de 2026.
-
-- **ASHAKids:** [landing](https://github.com/sromansilva/ashakids-platform/commit/5dacd55).
-- **UTPLiteApp:** [calendario Android](https://github.com/sromansilva/UTPLiteApp/commit/d2b4dc3) (2025).
-
-[Actividad oficial actual](https://github.com/amaximilianorodri?tab=overview)
-
-![Resumen de repositorios públicos propios y estrellas, sin sumar la actividad de equipos.](assets/actividad/resumen.svg)
-
 <details>
-<summary><strong>Ver lenguajes de los repositorios públicos propios</strong></summary>
+<summary><strong>Quiero ver código</strong></summary>
+<br>
 
-![Lenguajes por bytes de repositorios públicos propios, excluyendo forks. No mide dominio ni autoría exclusiva.](assets/actividad/lenguajes.svg)
-
-Los lenguajes de proyectos colaborativos se describen en los casos; no se añaden a los bytes de mis repositorios.
+- [Módulos del portal de Alerta Trujillo](https://github.com/SebastianHDC/Alerta-Trujillo/commit/f5eb317) · React, TypeScript y FastAPI
+- [Alerta Trujillo como app instalable](https://github.com/SebastianHDC/Alerta-Trujillo/commit/821be9e) · cámara, ubicación y PWA
+- [Landing de ASHAKids](https://github.com/sromansilva/ashakids-platform/commit/5dacd55) · React y TypeScript
+- [Calendario de UTPLiteApp](https://github.com/sromansilva/UTPLiteApp/commit/d2b4dc3) · Android
 
 </details>
 
-<img src="assets/anime/noche.webp" width="100%" alt="Pequeños pasos también te llevan a grandes lugares. Escena decorativa de Doraemon, escritorio tecnológico y estrellas en azul noche.">
+<details>
+<summary><strong>Tengo una idea y busco con quién hacerla</strong></summary>
+<br>
 
-<p align="center"><img src="assets/anime/frase-pasos.png" width="560" alt="Doraemon astronauta: Pequeños pasos también te llevan a grandes lugares. 💙"></p>
+Me gustan los proyectos de educación, inclusión y mejora de procesos. Cuéntame por [LinkedIn](https://www.linkedin.com/in/amparito-maximiliano-rodriguez) qué problema quieres resolver y a quién le pasa.
 
-[GitHub · @amaximilianorodri](https://github.com/amaximilianorodri) · [Versión estática del separador](assets/anime/separador.png) · [Mantenimiento](docs/MANTENIMIENTO.md) · [Créditos visuales](docs/CREDITOS_VISUALES.md) · [Escenas y animaciones](docs/ESCENAS_Y_ANIMACIONES.md)
+</details>
+
+## Proyectos
+
+Abre cada uno para ver una captura, qué hice yo y los enlaces.
+
+<details open>
+<summary><strong>Alerta Trujillo</strong> · incidencias urbanas reportadas por vecinos</summary>
+<br>
+
+<img src="assets/proyectos/alerta-trujillo.webp" width="100%" alt="Portal interno de Alerta Trujillo con datos de demostración.">
+
+Los vecinos reportan incidencias en un mapa y un equipo las revisa antes de darlas por verificadas.
+
+**Mi parte:** los módulos del portal interno, la app instalable con cámara y ubicación, y la preparación del despliegue.<br>
+**Hecho con:** React, TypeScript, FastAPI, PostgreSQL y Supabase.<br>
+**[Ver repositorio del equipo](https://github.com/SebastianHDC/Alerta-Trujillo)**
+
+</details>
+
+<details>
+<summary><strong>EduKids y ASHAKids</strong> · apoyo al lenguaje para niñas y niños</summary>
+<br>
+
+<img src="assets/proyectos/edukids.webp" width="100%" alt="Página de inicio de EduKids, la primera versión.">
+
+Empezó en casa, con actividades hechas a mano para acompañar a mis hermanitos. Primero fue EduKids, un sitio web hecho por mí, y luego ASHAKids, una plataforma desarrollada en equipo.
+
+**Mi parte:** la idea original, el desarrollo de EduKids y la landing de ASHAKids.<br>
+**Hecho con:** HTML, CSS y JavaScript en EduKids; React, TypeScript, FastAPI y PostgreSQL en ASHAKids.<br>
+**[Demo de EduKids](https://amaximilianorodri.github.io/EduKids/)** · **[Repositorio de ASHAKids](https://github.com/sromansilva/ashakids-platform/tree/dev)** · **[La historia completa](docs/ashakids.md)**
+
+</details>
+
+<details>
+<summary><strong>JMP PINGUS</strong> · inventario y solicitudes de materiales</summary>
+<br>
+
+Sistema interno para solicitudes, devoluciones y control de materiales. El código es privado porque pertenece a la empresa.
+
+**Mi parte:** flujo de solicitudes y devoluciones, documentos PDF, perfiles y lógica de datos.<br>
+**Hecho con:** React, TypeScript, Tailwind CSS, Supabase y PostgreSQL.<br>
+**[Más sobre mi participación](docs/jmp.md)**
+
+</details>
+
+<details>
+<summary><strong>LifeXperience</strong> · practicar situaciones de la vida real</summary>
+<br>
+
+<img src="assets/proyectos/lifexperience.webp" width="100%" alt="Pantalla de bienvenida de LifeXperience.">
+
+Simulaciones e historias interactivas para entrenar habilidades antes de necesitarlas.
+
+**Mi parte:** la propuesta y el prototipo.<br>
+**Hecho con:** Figma Make.<br>
+**[Abrir prototipo](https://www.figma.com/make/PEM0hl8lFPZMcPFT7gFbYG/Next-steps-discussion)**
+
+</details>
+
+<details>
+<summary><strong>MirrorMind</strong> · bienestar emocional por voz y rostro</summary>
+<br>
+
+<img src="assets/proyectos/mirrormind.webp" width="100%" alt="Pantalla de inicio de MirrorMind.">
+
+Prototipo académico desarrollado en equipo. Algunas pantallas son simuladas y no sirve como diagnóstico.
+
+**Hecho con:** React, TypeScript y TensorFlow.js.<br>
+**[Ver repositorio](https://github.com/amaximilianorodri/MirrorMind)**
+
+</details>
+
+<details>
+<summary><strong>Otros proyectos</strong> · un juego, una app Android y dos prototipos</summary>
+<br>
+
+| Proyecto | Qué es | Mi parte |
+| --- | --- | --- |
+| [NeuroEcho](https://github.com/Game-Lab-4-0-UTP-Group-7-Team-2/threadbare) | Juego en Godot creado en GAMELAB 4.0, sobre [Threadbare](https://github.com/endlessm/threadbare) de Endless | Diseño de la propuesta |
+| [UTPLiteApp](https://github.com/sromansilva/UTPLiteApp) | App Android académica con datos de demostración | Calendario, anuncios y login |
+| [MANKA+](https://www.figma.com/proto/E2MQIJzdnrB3AHdduSVq4r/Manka-3.0?node-id=22-2&starting-point-node-id=22%3A2) | Organización de ollas comunes en Perú | Propuesta y prototipo en Figma |
+| [LOOKMI](https://www.figma.com/make/QWhvi0W8B2Do0OfQGDDvJZ/Idea-Development-Support) | Probar estilos en el avatar de tu mascota | Prototipo en Figma |
+
+</details>
+
+## Mini reto
+
+Un almacén dice que «el sistema está mal» porque el stock nunca coincide. Es un caso inventado. **¿Por dónde empiezas?**
+
+<details>
+<summary>A. Programo un sistema nuevo</summary>
+<br>
+
+Tres meses después, el stock sigue sin coincidir, ahora con mejor diseño. Nadie había preguntado cómo se registran las salidas. **Prueba otra opción.**
+
+</details>
+
+<details>
+<summary>B. Paso una mañana en el almacén</summary>
+<br>
+
+Descubres que las salidas urgentes se anotan en un cuaderno y se registran al final del día, cuando alguien se acuerda. **¿Y ahora?**
+
+<details>
+<summary>B1. Prohíbo el cuaderno</summary>
+<br>
+
+Aparece un segundo cuaderno. El problema era que registrar tomaba demasiado tiempo. **Prueba la otra.**
+
+</details>
+
+<details>
+<summary>B2. Hago que registrar sea más rápido que anotar</summary>
+<br>
+
+**Lo resolviste.** Un prototipo simple, una semana de prueba con quienes lo usan y varios ajustes después, el cuaderno queda en un cajón. Es el mismo recorrido del diagrama de arriba.
+
+</details>
+
+</details>
+
+<details>
+<summary>C. Pido un inventario completo</summary>
+<br>
+
+El stock cuadra el lunes. El jueves ya no. Corregiste el número, no la causa. **Prueba otra opción.**
+
+</details>
+
+## Herramientas
+
+| Para | Uso |
+| --- | --- |
+| **Entender** | BPMN, Scrum, Trello, Notion |
+| **Diseñar** | Figma |
+| **Construir** | React, TypeScript, JavaScript, Tailwind CSS, HTML y CSS |
+| **Datos** | PostgreSQL, Supabase, SQL |
+| **Colaborar** | Git, GitHub |
