@@ -1,180 +1,221 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/cabecera-movil-oscuro.svg">
-  <source media="(max-width: 600px)" srcset="assets/cabecera-movil-claro.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cabecera-oscuro.svg">
-  <img src="assets/cabecera-claro.svg" width="100%" alt="Amparito Maximiliano. Convierto procesos en sistemas que la gente puede usar. Diagrama animado: necesidad, proceso, prototipo, revisión y sistema.">
+  <source media="(max-width: 600px)" srcset="assets/tablero-movil.svg">
+  <img src="assets/tablero.svg" width="100%" alt="Amparito Maximiliano. Gestión de proyectos, procesos y desarrollo web. Tablero animado con tarjetas que avanzan hasta quedar hechas.">
 </picture>
 
-Estudio Ingeniería de Sistemas e Informática y hago mis prácticas desarrollando el sistema de inventario de **JMP PINGUS**. Me interesa el punto donde se juntan los procesos, el diseño y el código: entender cómo trabaja la gente antes de construirle una herramienta.
+<p align="center">
+<a href="#gestion"><img src="assets/botones/gestion.svg" height="42" alt="Gestión"></a>
+<a href="#proyectos"><img src="assets/botones/proyectos.svg" height="42" alt="Proyectos"></a>
+<a href="#colaboraciones"><img src="assets/botones/equipo.svg" height="42" alt="Colaboraciones"></a>
+<a href="#reto"><img src="assets/botones/reto.svg" height="42" alt="Mini reto"></a>
+<a href="https://www.linkedin.com/in/amparito-maximiliano-rodriguez"><img src="assets/botones/linkedin.svg" height="42" alt="LinkedIn"></a>
+</p>
 
-**[LinkedIn](https://www.linkedin.com/in/amparito-maximiliano-rodriguez)** · **[Proyectos](#proyectos)** · **[Mini reto](#mini-reto)** · **[Herramientas](#herramientas)**
+Estudio Ingeniería de Sistemas e Informática y hago mis prácticas en el sistema de inventario de **JMP PINGUS**. Me gusta ordenar una idea, convertirla en tareas claras y también construirla: por eso me muevo entre la **gestión de proyectos** y el **código**.
 
-## ¿Qué te trae por aquí?
+<a name="gestion"></a>
+
+## <img src="assets/iconos/kanban.svg" width="28" height="28" align="absmiddle" alt=""> Cómo llevo un proyecto
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/ruta-movil-oscuro.svg">
+  <source media="(max-width: 600px)" srcset="assets/ruta-movil-claro.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/ruta-oscuro.svg">
+  <img src="assets/ruta-claro.svg" width="100%" alt="Entender, planificar, construir, probar y entregar. Si la prueba falla, se vuelve a construir.">
+</picture>
+
+Abre cada etapa:
 
 <details>
-<summary><strong>Busco a alguien para mi equipo</strong></summary>
+<summary><img src="assets/iconos/search.svg" width="20" height="20" align="absmiddle" alt=""> <strong>Entender</strong></summary>
 <br>
 
-- **Ahora:** prácticas en desarrollo de sistemas, con frontend, backend y lógica de datos.
-- **Aporto:** análisis de procesos, prototipos en Figma y desarrollo web con React y Supabase.
-- **Para empezar:** mira [Alerta Trujillo](#proyectos), mi proyecto público más completo.
-- **Hablemos:** escríbeme por [LinkedIn](https://www.linkedin.com/in/amparito-maximiliano-rodriguez).
+Converso con quienes viven el problema y dibujo el proceso actual en **BPMN**. Antes de proponer una pantalla, quiero saber dónde se traba el trabajo.
 
 </details>
 
 <details>
-<summary><strong>Quiero ver código</strong></summary>
+<summary><img src="assets/iconos/clipboard-list.svg" width="20" height="20" align="absmiddle" alt=""> <strong>Planificar</strong></summary>
 <br>
 
-- [Módulos del portal de Alerta Trujillo](https://github.com/SebastianHDC/Alerta-Trujillo/commit/f5eb317) · React, TypeScript y FastAPI
-- [Alerta Trujillo como app instalable](https://github.com/SebastianHDC/Alerta-Trujillo/commit/821be9e) · cámara, ubicación y PWA
-- [Landing de ASHAKids](https://github.com/sromansilva/ashakids-platform/commit/5dacd55) · React y TypeScript
-- [Calendario de UTPLiteApp](https://github.com/sromansilva/UTPLiteApp/commit/d2b4dc3) · Android
+Convierto la idea en tareas pequeñas, con prioridad y responsable, en **Trello** o **Notion**. Si algo no cabe en la entrega, se decide al inicio y no el último día.
 
 </details>
 
 <details>
-<summary><strong>Tengo una idea y busco con quién hacerla</strong></summary>
+<summary><img src="assets/iconos/code-xml.svg" width="20" height="20" align="absmiddle" alt=""> <strong>Construir</strong></summary>
 <br>
 
-Me gustan los proyectos de educación, inclusión y mejora de procesos. Cuéntame por [LinkedIn](https://www.linkedin.com/in/amparito-maximiliano-rodriguez) qué problema quieres resolver y a quién le pasa.
+Avanzo por partes, con **Scrum** y ramas separadas en **Git**. Así el equipo revisa cambios cortos y nadie espera al final para integrar.
 
 </details>
 
-## Proyectos
+<details>
+<summary><img src="assets/iconos/flask-conical.svg" width="20" height="20" align="absmiddle" alt=""> <strong>Probar</strong></summary>
+<br>
 
-Abre cada uno para ver una captura, qué hice yo y los enlaces.
+Muestro el prototipo pronto, recojo lo que no funcionó y lo ajusto. Es la flecha que regresa en el diagrama.
+
+</details>
+
+<details>
+<summary><img src="assets/iconos/rocket.svg" width="20" height="20" align="absmiddle" alt=""> <strong>Entregar</strong></summary>
+<br>
+
+Dejo el proyecto desplegado y documentado, para que otra persona pueda continuarlo.
+
+</details>
+
+**<img src="assets/iconos/graduation-cap.svg" width="20" height="20" align="absmiddle" alt=""> Formación en gestión**
+
+- Gestión Efectiva de Proyectos y Equipos · Santander Open Academy, 2026
+- Programa de Liderazgo y Alto Rendimiento · Generación TOP UTP
+
+<a name="proyectos"></a>
+
+## <img src="assets/iconos/folder-kanban.svg" width="28" height="28" align="absmiddle" alt=""> Proyectos destacados
 
 <details open>
-<summary><strong>Alerta Trujillo</strong> · incidencias urbanas reportadas por vecinos</summary>
+<summary><img src="assets/iconos/map-pin.svg" width="20" height="20" align="absmiddle" alt=""> <strong>Alerta Trujillo</strong> · incidencias urbanas reportadas por vecinos</summary>
 <br>
 
 <img src="assets/proyectos/alerta-trujillo.webp" width="100%" alt="Portal interno de Alerta Trujillo con datos de demostración.">
 
 Los vecinos reportan incidencias en un mapa y un equipo las revisa antes de darlas por verificadas.
 
-**Mi parte:** los módulos del portal interno, la app instalable con cámara y ubicación, y la preparación del despliegue.<br>
-**Hecho con:** React, TypeScript, FastAPI, PostgreSQL y Supabase.<br>
-**[Ver repositorio del equipo](https://github.com/SebastianHDC/Alerta-Trujillo)**
+| Qué hice | Dónde verlo |
+| --- | --- |
+| **Gestión:** unificar la app, el portal y el informe en una sola visión, e integrar cambios del equipo | [Visión unificada](https://github.com/SebastianHDC/Alerta-Trujillo/commit/60fd4e8) · [Integración](https://github.com/SebastianHDC/Alerta-Trujillo/pull/5) |
+| **Producto:** los siete módulos del portal interno | [Ver cambio](https://github.com/SebastianHDC/Alerta-Trujillo/commit/f5eb317) |
+| **Desarrollo:** app instalable con cámara y ubicación | [Ver cambio](https://github.com/SebastianHDC/Alerta-Trujillo/commit/821be9e) |
+
+React · TypeScript · FastAPI · PostgreSQL · Supabase
+
+**[Abrir repositorio](https://github.com/SebastianHDC/Alerta-Trujillo)**
 
 </details>
 
 <details>
-<summary><strong>EduKids y ASHAKids</strong> · apoyo al lenguaje para niñas y niños</summary>
+<summary><img src="assets/iconos/heart-handshake.svg" width="20" height="20" align="absmiddle" alt=""> <strong>ASHAKids</strong> · apoyo al lenguaje para niñas y niños</summary>
 <br>
 
-<img src="assets/proyectos/edukids.webp" width="100%" alt="Página de inicio de EduKids, la primera versión.">
+Empezó en casa, acompañando a mis hermanitos, y hoy es una plataforma que construimos en equipo.
 
-Empezó en casa, con actividades hechas a mano para acompañar a mis hermanitos. Primero fue EduKids, un sitio web hecho por mí, y luego ASHAKids, una plataforma desarrollada en equipo.
+| Qué hice | Dónde verlo |
+| --- | --- |
+| **Idea original** del proyecto | [La historia](docs/ashakids.md) |
+| **Diseño:** landing, inicio de sesión y panel de administración | [Landing](https://github.com/sromansilva/ashakids-platform/commit/5dacd55) · [Acceso](https://github.com/sromansilva/ashakids-platform/commit/018dc42) · [Panel](https://github.com/sromansilva/ashakids-platform/commit/5312b27) |
+| **Juegos:** sonidos, palabras y ritmo, con voz y tutoriales | [Sonidos](https://github.com/sromansilva/ashakids-platform/commit/e54c480) · [Palabras](https://github.com/sromansilva/ashakids-platform/commit/fb2dbb9) · [Ritmo](https://github.com/sromansilva/ashakids-platform/commit/e2ba445) |
 
-**Mi parte:** la idea original, el desarrollo de EduKids y la landing de ASHAKids.<br>
-**Hecho con:** HTML, CSS y JavaScript en EduKids; React, TypeScript, FastAPI y PostgreSQL en ASHAKids.<br>
-**[Demo de EduKids](https://amaximilianorodri.github.io/EduKids/)** · **[Repositorio de ASHAKids](https://github.com/sromansilva/ashakids-platform/tree/dev)** · **[La historia completa](docs/ashakids.md)**
+React · TypeScript · Tailwind CSS · Express · PostgreSQL
+
+**[Abrir repositorio](https://github.com/sromansilva/ashakids-platform)**
 
 </details>
 
 <details>
-<summary><strong>JMP PINGUS</strong> · inventario y solicitudes de materiales</summary>
+<summary><img src="assets/iconos/puzzle.svg" width="20" height="20" align="absmiddle" alt=""> <strong>EduKids</strong> · donde empezó todo</summary>
 <br>
 
-Sistema interno para solicitudes, devoluciones y control de materiales. El código es privado porque pertenece a la empresa.
+<img src="assets/proyectos/edukids.webp" width="100%" alt="Página de inicio de EduKids.">
 
-**Mi parte:** flujo de solicitudes y devoluciones, documentos PDF, perfiles y lógica de datos.<br>
-**Hecho con:** React, TypeScript, Tailwind CSS, Supabase y PostgreSQL.<br>
-**[Más sobre mi participación](docs/jmp.md)**
+La primera versión de esa idea: cuentos, canciones y juegos en un sitio web hecho por mí.
+
+HTML · CSS · JavaScript
+
+**[Abrir demo](https://amaximilianorodri.github.io/EduKids/)** · **[Repositorio](https://github.com/amaximilianorodri/EduKids)**
 
 </details>
 
 <details>
-<summary><strong>LifeXperience</strong> · practicar situaciones de la vida real</summary>
+<summary><img src="assets/iconos/route.svg" width="20" height="20" align="absmiddle" alt=""> <strong>LifeXperience</strong> · practicar situaciones de la vida real</summary>
 <br>
 
 <img src="assets/proyectos/lifexperience.webp" width="100%" alt="Pantalla de bienvenida de LifeXperience.">
 
-Simulaciones e historias interactivas para entrenar habilidades antes de necesitarlas.
+Simulaciones e historias interactivas para entrenar habilidades antes de necesitarlas. Trabajé en la propuesta y el prototipo.
 
-**Mi parte:** la propuesta y el prototipo.<br>
-**Hecho con:** Figma Make.<br>
-**[Abrir prototipo](https://www.figma.com/make/PEM0hl8lFPZMcPFT7gFbYG/Next-steps-discussion)**
+**[Abrir prototipo en Figma](https://www.figma.com/make/PEM0hl8lFPZMcPFT7gFbYG/Next-steps-discussion)**
+
+</details>
+
+<a name="colaboraciones"></a>
+
+## <img src="assets/iconos/users.svg" width="28" height="28" align="absmiddle" alt=""> Donde he colaborado
+
+| | Proyecto | Qué es | Mi aporte |
+| --- | --- | --- | --- |
+| <img src="assets/iconos/package.svg" width="24" height="24" align="absmiddle" alt=""> | [**JMP PINGUS**](docs/jmp.md) | Inventario de una empresa (código privado) | Solicitudes, devoluciones, PDF y datos |
+| <img src="assets/iconos/map-pin.svg" width="24" height="24" align="absmiddle" alt=""> | [**Alerta Trujillo**](https://github.com/SebastianHDC/Alerta-Trujillo) | Incidencias urbanas | Portal, app instalable e integración |
+| <img src="assets/iconos/heart-handshake.svg" width="24" height="24" align="absmiddle" alt=""> | [**ASHAKids**](https://github.com/sromansilva/ashakids-platform) | Apoyo al lenguaje infantil | Idea, diseño y juegos |
+| <img src="assets/iconos/brain.svg" width="24" height="24" align="absmiddle" alt=""> | [**MirrorMind**](https://github.com/amaximilianorodri/MirrorMind) | Bienestar emocional, prototipo | Configuración inicial en Azure Pipelines |
+| <img src="assets/iconos/gamepad-2.svg" width="24" height="24" align="absmiddle" alt=""> | [**NeuroEcho**](https://github.com/Game-Lab-4-0-UTP-Group-7-Team-2/threadbare) | Juego de GAMELAB 4.0 sobre [Threadbare](https://github.com/endlessm/threadbare) | Diseño de la propuesta |
+| <img src="assets/iconos/smartphone.svg" width="24" height="24" align="absmiddle" alt=""> | [**UTPLiteApp**](https://github.com/sromansilva/UTPLiteApp) | App Android académica | Calendario, anuncios y login |
+| <img src="assets/iconos/school.svg" width="24" height="24" align="absmiddle" alt=""> | [**ProyectoHeDe**](https://github.com/j3zkills/ProyectoHeDe) | Página web para un colegio | Cambios de contenido e integración |
+
+**<img src="assets/iconos/lightbulb.svg" width="20" height="20" align="absmiddle" alt=""> Ideas que llevé a prototipo:** [MANKA+](https://www.figma.com/proto/E2MQIJzdnrB3AHdduSVq4r/Manka-3.0?node-id=22-2&starting-point-node-id=22%3A2), para organizar ollas comunes, y [LOOKMI](https://www.figma.com/make/QWhvi0W8B2Do0OfQGDDvJZ/Idea-Development-Support), para probar estilos en el avatar de tu mascota.
+
+<a name="reto"></a>
+
+## <img src="assets/iconos/gamepad-2.svg" width="28" height="28" align="absmiddle" alt=""> Mini reto: te toca dirigir
+
+Faltan dos semanas para entregar y el cliente pide una función nueva. El equipo ya está al límite. **¿Qué haces?** *(Caso inventado.)*
+
+<details>
+<summary><img src="assets/iconos/flag.svg" width="20" height="20" align="absmiddle" alt=""> <strong>A. Digo que sí a todo</strong></summary>
+<br>
+
+Se trabaja de madrugada, nadie prueba y la entrega sale con errores. **Prueba otra opción.**
 
 </details>
 
 <details>
-<summary><strong>MirrorMind</strong> · bienestar emocional por voz y rostro</summary>
+<summary><img src="assets/iconos/flag.svg" width="20" height="20" align="absmiddle" alt=""> <strong>B. Pregunto qué problema resuelve y cuánto cuesta</strong></summary>
 <br>
 
-<img src="assets/proyectos/mirrormind.webp" width="100%" alt="Pantalla de inicio de MirrorMind.">
+Resulta que sí es importante y toma cuatro días. **¿Cómo la metes en el plan?**
 
-Prototipo académico desarrollado en equipo. Algunas pantallas son simuladas y no sirve como diagnóstico.
+<details>
+<summary><img src="assets/iconos/target.svg" width="20" height="20" align="absmiddle" alt=""> <strong>B1. Entra, y todo lo demás se queda igual</strong></summary>
+<br>
 
-**Hecho con:** React, TypeScript y TensorFlow.js.<br>
-**[Ver repositorio](https://github.com/amaximilianorodri/MirrorMind)**
+El plan dice que alcanza. El equipo sabe que no. **Prueba la otra.**
 
 </details>
 
 <details>
-<summary><strong>Otros proyectos</strong> · un juego, una app Android y dos prototipos</summary>
+<summary><img src="assets/iconos/target.svg" width="20" height="20" align="absmiddle" alt=""> <strong>B2. Entra, y sale algo de menor prioridad</strong></summary>
 <br>
 
-| Proyecto | Qué es | Mi parte |
-| --- | --- | --- |
-| [NeuroEcho](https://github.com/Game-Lab-4-0-UTP-Group-7-Team-2/threadbare) | Juego en Godot creado en GAMELAB 4.0, sobre [Threadbare](https://github.com/endlessm/threadbare) de Endless | Diseño de la propuesta |
-| [UTPLiteApp](https://github.com/sromansilva/UTPLiteApp) | App Android académica con datos de demostración | Calendario, anuncios y login |
-| [MANKA+](https://www.figma.com/proto/E2MQIJzdnrB3AHdduSVq4r/Manka-3.0?node-id=22-2&starting-point-node-id=22%3A2) | Organización de ollas comunes en Perú | Propuesta y prototipo en Figma |
-| [LOOKMI](https://www.figma.com/make/QWhvi0W8B2Do0OfQGDDvJZ/Idea-Development-Support) | Probar estilos en el avatar de tu mascota | Prototipo en Figma |
-
-</details>
-
-## Mini reto
-
-Un almacén dice que «el sistema está mal» porque el stock nunca coincide. Es un caso inventado. **¿Por dónde empiezas?**
-
-<details>
-<summary>A. Programo un sistema nuevo</summary>
-<br>
-
-Tres meses después, el stock sigue sin coincidir, ahora con mejor diseño. Nadie había preguntado cómo se registran las salidas. **Prueba otra opción.**
-
-</details>
-
-<details>
-<summary>B. Paso una mañana en el almacén</summary>
-<br>
-
-Descubres que las salidas urgentes se anotan en un cuaderno y se registran al final del día, cuando alguien se acuerda. **¿Y ahora?**
-
-<details>
-<summary>B1. Prohíbo el cuaderno</summary>
-<br>
-
-Aparece un segundo cuaderno. El problema era que registrar tomaba demasiado tiempo. **Prueba la otra.**
-
-</details>
-
-<details>
-<summary>B2. Hago que registrar sea más rápido que anotar</summary>
-<br>
-
-**Lo resolviste.** Un prototipo simple, una semana de prueba con quienes lo usan y varios ajustes después, el cuaderno queda en un cajón. Es el mismo recorrido del diagrama de arriba.
+**¡Proyecto entregado!** El cliente eligió qué era más importante, el equipo llegó a la fecha y lo que salió quedó anotado para la siguiente versión.
 
 </details>
 
 </details>
 
 <details>
-<summary>C. Pido un inventario completo</summary>
+<summary><img src="assets/iconos/flag.svg" width="20" height="20" align="absmiddle" alt=""> <strong>C. Digo que no, el alcance está cerrado</strong></summary>
 <br>
 
-El stock cuadra el lunes. El jueves ya no. Corregiste el número, no la causa. **Prueba otra opción.**
+Cumples la fecha, pero el cliente recibe algo que ya no le sirve del todo. **Prueba otra opción.**
 
 </details>
 
-## Herramientas
+<a name="herramientas"></a>
 
-| Para | Uso |
-| --- | --- |
-| **Entender** | BPMN, Scrum, Trello, Notion |
-| **Diseñar** | Figma |
-| **Construir** | React, TypeScript, JavaScript, Tailwind CSS, HTML y CSS |
-| **Datos** | PostgreSQL, Supabase, SQL |
-| **Colaborar** | Git, GitHub |
+## <img src="assets/iconos/wrench.svg" width="28" height="28" align="absmiddle" alt=""> Herramientas
+
+**Gestionar y diseñar**
+
+<img src="assets/herramientas/scrum.svg" height="36" alt="Scrum"> <img src="assets/herramientas/bpmn.svg" height="36" alt="BPMN"> <img src="assets/herramientas/trello.svg" height="36" alt="Trello"> <img src="assets/herramientas/notion.svg" height="36" alt="Notion"> <img src="assets/herramientas/figma.svg" height="36" alt="Figma">
+
+**Construir**
+
+<img src="assets/herramientas/react.svg" height="36" alt="React"> <img src="assets/herramientas/typescript.svg" height="36" alt="TypeScript"> <img src="assets/herramientas/javascript.svg" height="36" alt="JavaScript"> <img src="assets/herramientas/tailwind.svg" height="36" alt="Tailwind CSS"> <img src="assets/herramientas/html.svg" height="36" alt="HTML"> <img src="assets/herramientas/css.svg" height="36" alt="CSS"> <img src="assets/herramientas/postgresql.svg" height="36" alt="PostgreSQL"> <img src="assets/herramientas/supabase.svg" height="36" alt="Supabase"> <img src="assets/herramientas/git.svg" height="36" alt="Git"> <img src="assets/herramientas/github.svg" height="36" alt="GitHub">
+
+---
+
+<p align="center">
+<strong>¿Tienes un proyecto que ordenar o construir?</strong><br><br>
+<a href="https://www.linkedin.com/in/amparito-maximiliano-rodriguez"><img src="assets/botones/linkedin.svg" height="42" alt="Conversemos por LinkedIn"></a>
+</p>

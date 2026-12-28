@@ -16,7 +16,11 @@ El seguimiento no sustituye una evaluación ni un diagnóstico profesional.
 
 ## Mi parte
 
-La idea original, el desarrollo de EduKids y la [landing de ASHAKids](https://github.com/sromansilva/ashakids-platform/commit/5dacd55). El backend y el resto de las funciones son trabajo del equipo.
+- La idea original y el desarrollo de EduKids.
+- El rediseño de la [landing](https://github.com/sromansilva/ashakids-platform/commit/5dacd55), el [inicio de sesión](https://github.com/sromansilva/ashakids-platform/commit/018dc42) y el [panel de administración](https://github.com/sromansilva/ashakids-platform/commit/5312b27).
+- Juegos de [sonidos](https://github.com/sromansilva/ashakids-platform/commit/e54c480), [palabras](https://github.com/sromansilva/ashakids-platform/commit/fb2dbb9) y [ritmo](https://github.com/sromansilva/ashakids-platform/commit/e2ba445).
+
+El resto de la plataforma es trabajo del equipo.
 
 ## Tecnologías
 
@@ -24,6 +28,6 @@ La idea original, el desarrollo de EduKids y la [landing de ASHAKids](https://gi
 | --- | --- |
 | EduKids | HTML, CSS y JavaScript |
 | ASHAKids, interfaz | React, TypeScript, Tailwind CSS y Vite |
-| ASHAKids, backend | Python, FastAPI, SQLAlchemy y PostgreSQL |
+| ASHAKids, backend | TypeScript, Express, Drizzle ORM y PostgreSQL |
 
-[Repositorio de ASHAKids](https://github.com/sromansilva/ashakids-platform/tree/dev) · [Repositorio de EduKids](https://github.com/amaximilianorodri/EduKids) · [Volver al perfil](../README.md)
+[Repositorio de ASHAKids](https://github.com/sromansilva/ashakids-platform) · [Repositorio de EduKids](https://github.com/amaximilianorodri/EduKids) · [Volver al perfil](../README.md)
