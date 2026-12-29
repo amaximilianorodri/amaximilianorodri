@@ -1,16 +1,20 @@
-<picture>
+<a href="https://amaximilianorodri.github.io/amaximilianorodri/"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="dark-movil.svg">
   <source media="(max-width: 600px)" srcset="light-movil.svg">
   <source media="(prefers-color-scheme: dark)" srcset="dark.svg">
   <img src="light.svg" width="100%" alt="Amparito Maximiliano Rodríguez. Procesos, datos y software con IA. Una persona rema un caballito de totora sobre un mar hecho de código.">
-</picture>
+</picture></a>
 
 <p align="center">
-<a href="#gestion"><img src="assets/botones/gestion.svg" height="42" alt="Gestión"></a>
-<a href="#proyectos"><img src="assets/botones/proyectos.svg" height="42" alt="Proyectos"></a>
-<a href="#colaboraciones"><img src="assets/botones/equipo.svg" height="42" alt="Colaboraciones"></a>
-<a href="#reto"><img src="assets/botones/reto.svg" height="42" alt="Mini reto"></a>
-<a href="https://www.linkedin.com/in/amparito-maximiliano-rodriguez"><img src="assets/botones/linkedin.svg" height="42" alt="LinkedIn"></a>
+<a href="https://amaximilianorodri.github.io/amaximilianorodri/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/interactivo-oscuro.svg"><img src="assets/botones/interactivo-claro.svg" height="42" alt="Abrir la versión interactiva"></picture></a>
+</p>
+
+<p align="center">
+<a href="#gestion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/gestion-oscuro.svg"><img src="assets/botones/gestion-claro.svg" height="42" alt="Gestión"></picture></a>
+<a href="#proyectos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/proyectos-oscuro.svg"><img src="assets/botones/proyectos-claro.svg" height="42" alt="Proyectos"></picture></a>
+<a href="#colaboraciones"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/equipo-oscuro.svg"><img src="assets/botones/equipo-claro.svg" height="42" alt="Colaboraciones"></picture></a>
+<a href="#reto"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/reto-oscuro.svg"><img src="assets/botones/reto-claro.svg" height="42" alt="Mini reto"></picture></a>
+<a href="https://www.linkedin.com/in/amparito-maximiliano-rodriguez"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/linkedin-oscuro.svg"><img src="assets/botones/linkedin-claro.svg" height="42" alt="LinkedIn"></picture></a>
 </p>
 
 Me interesa entender por qué un proceso se traba y construir algo que lo haga más simple. Hoy lo hago en mis prácticas, desarrollando los sistemas de inventario y asistencia de **JMP PINGUS**, y en proyectos de equipo sobre educación y seguridad ciudadana. Estudio Ingeniería de Sistemas e Informática en la **UTP, Trujillo**, y me muevo entre la gestión de proyectos, los datos y el código.
@@ -256,23 +260,23 @@ Cumples la fecha, pero el cliente recibe algo que ya no le sirve del todo. **Pru
 ## <img src="assets/iconos/wrench.svg" width="28" height="28" align="absmiddle" alt=""> Herramientas
 
 **Programación**<br>
-<img src="assets/herramientas/python.svg" height="36" alt="Python"> <img src="assets/herramientas/typescript.svg" height="36" alt="TypeScript"> <img src="assets/herramientas/javascript.svg" height="36" alt="JavaScript"> <img src="assets/herramientas/react.svg" height="36" alt="React"> <img src="assets/herramientas/reactnative.svg" height="36" alt="React Native"> <img src="assets/herramientas/tailwind.svg" height="36" alt="Tailwind CSS"> <img src="assets/herramientas/html.svg" height="36" alt="HTML"> <img src="assets/herramientas/css.svg" height="36" alt="CSS">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/herramientas/python-oscuro.svg"><img src="assets/herramientas/python-claro.svg" height="36" alt="Python"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/herramientas/typescript-oscuro.svg"><img src="assets/herramientas/typescript-claro.svg" height="36" alt="TypeScript"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/herramientas/javascript-oscuro.svg"><img src="assets/herramientas/javascript-claro.svg" height="36" alt="JavaScript"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/herramientas/react-oscuro.svg"><img src="assets/herramientas/react-claro.svg" height="36" alt="React"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/herramientas/reactnative-oscuro.svg"><img src="assets/herramientas/reactnative-claro.svg" height="36" alt="React Native"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/herramientas/tailwind-oscuro.svg"><img src="assets/herramientas/tailwind-claro.svg" height="36" alt="Tailwind CSS"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/herramientas/html-oscuro.svg"><img src="assets/herramientas/html-claro.svg" height="36" alt="HTML"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/herramientas/css-oscuro.svg"><img src="assets/herramientas/css-claro.svg" height="36" alt="CSS"></picture>
 
 **Bases de datos**<br>
-<img src="assets/herramientas/sqlserver.svg" height="36" alt="SQL Server"> <img src="assets/herramientas/postgresql.svg" height="36" alt="PostgreSQL"> <img src="assets/herramientas/supabase.svg" height="36" alt="Supabase">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/herramientas/sqlserver-oscuro.svg"><img src="assets/herramientas/sqlserver-claro.svg" height="36" alt="SQL Server"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/herramientas/postgresql-oscuro.svg"><img src="assets/herramientas/postgresql-claro.svg" height="36" alt="PostgreSQL"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/herramientas/supabase-oscuro.svg"><img src="assets/herramientas/supabase-claro.svg" height="36" alt="Supabase"></picture>
 
 **Desarrollo y despliegue**<br>
-<img src="assets/herramientas/git.svg" height="36" alt="Git"> <img src="assets/herramientas/github.svg" height="36" alt="GitHub"> <img src="assets/herramientas/vercel.svg" height="36" alt="Vercel">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/herramientas/git-oscuro.svg"><img src="assets/herramientas/git-claro.svg" height="36" alt="Git"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/herramientas/github-oscuro.svg"><img src="assets/herramientas/github-claro.svg" height="36" alt="GitHub"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/herramientas/vercel-oscuro.svg"><img src="assets/herramientas/vercel-claro.svg" height="36" alt="Vercel"></picture>
 
 **Gestión y diseño**<br>
-<img src="assets/herramientas/scrum.svg" height="36" alt="Scrum"> <img src="assets/herramientas/bpmn.svg" height="36" alt="BPMN"> <img src="assets/herramientas/trello.svg" height="36" alt="Trello"> <img src="assets/herramientas/notion.svg" height="36" alt="Notion"> <img src="assets/herramientas/figma.svg" height="36" alt="Figma">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/herramientas/scrum-oscuro.svg"><img src="assets/herramientas/scrum-claro.svg" height="36" alt="Scrum"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/herramientas/bpmn-oscuro.svg"><img src="assets/herramientas/bpmn-claro.svg" height="36" alt="BPMN"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/herramientas/trello-oscuro.svg"><img src="assets/herramientas/trello-claro.svg" height="36" alt="Trello"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/herramientas/notion-oscuro.svg"><img src="assets/herramientas/notion-claro.svg" height="36" alt="Notion"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/herramientas/figma-oscuro.svg"><img src="assets/herramientas/figma-claro.svg" height="36" alt="Figma"></picture>
 
 **IA**<br>
-<img src="assets/herramientas/claude.svg" height="36" alt="Claude"> <img src="assets/herramientas/chatgpt.svg" height="36" alt="ChatGPT">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/herramientas/claude-oscuro.svg"><img src="assets/herramientas/claude-claro.svg" height="36" alt="Claude"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/herramientas/chatgpt-oscuro.svg"><img src="assets/herramientas/chatgpt-claro.svg" height="36" alt="ChatGPT"></picture>
 
 ---
 
 <p align="center">
 <strong>¿Tienes un proyecto que ordenar o construir?</strong><br><br>
-<a href="https://www.linkedin.com/in/amparito-maximiliano-rodriguez"><img src="assets/botones/linkedin.svg" height="42" alt="Conversemos por LinkedIn"></a>
+<a href="https://www.linkedin.com/in/amparito-maximiliano-rodriguez"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/linkedin-oscuro.svg"><img src="assets/botones/linkedin-claro.svg" height="42" alt="Conversemos por LinkedIn"></picture></a>
 </p>

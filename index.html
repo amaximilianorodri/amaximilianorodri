@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="oscuro">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amparito Maximiliano · Procesos, datos y software</title>
+<meta name="description" content="Portafolio interactivo de Amparito Maximiliano Rodríguez: gestión de proyectos, software, datos e IA aplicada.">
+<style>
+:root{--bg:#030712;--panel:rgba(15,23,42,.78);--barra:rgba(255,255,255,.05);--tx:#F8FAFC;--mut:#A3B1C6;--linea:rgba(148,163,184,.28);--cy:#22D3EE;--vio:#A78BFA;--em:#34D399;--sol:#34D399;--mar:#22D3EE;--fig:#F8FAFC;--est:#64748B;--g1:rgba(124,58,237,.24);--g2:rgba(34,211,238,.16);--btn:#0F172A;--sobre:#030712;color-scheme:dark}
+[data-tema=claro]{--bg:#FFFFFF;--panel:rgba(238,246,255,.86);--barra:rgba(255,255,255,.8);--tx:#0F172A;--mut:#475569;--linea:rgba(37,99,235,.24);--cy:#0E7490;--vio:#6D28D9;--em:#047857;--sol:#059669;--mar:#0891B2;--fig:#0F172A;--est:#94A3B8;--g1:rgba(37,99,235,.14);--g2:rgba(6,182,212,.14);--btn:#FFFFFF;--sobre:#FFFFFF;color-scheme:light}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(900px 600px at 8% 0,var(--g1),transparent 70%),radial-gradient(900px 700px at 95% 60%,var(--g2),transparent 70%),var(--bg);background-attachment:fixed;color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;transition:background-color .3s,color .3s;min-height:100vh}
+.mono,.term,button,h1,h2,.lab{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+main,header{max-width:1180px;margin:auto;padding:0 20px}
+header{display:flex;align-items:center;gap:10px;padding-top:18px;padding-bottom:14px}
+.p{width:12px;height:12px;border-radius:50%}
+#tema{width:124px}
+header .ruta{color:var(--mut);margin-right:auto;margin-left:8px;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+button{font-size:14px;color:var(--tx);background:var(--btn);border:1px solid var(--linea);border-radius:9px;padding:9px 13px;cursor:pointer;transition:border-color .15s,transform .15s}
+button:hover{border-color:var(--cy)}button:active{transform:translateY(1px)}
+:focus-visible{outline:2px solid var(--cy);outline-offset:2px}
+.panel{background:var(--panel);border:1px solid var(--linea);border-radius:14px;overflow:hidden;min-width:0}
+.lab{display:flex;justify-content:space-between;gap:10px;background:var(--barra);border-bottom:1px solid var(--linea);padding:9px 16px;font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--vio)}
+.lab span{color:var(--mut);font-weight:400;letter-spacing:0;text-align:right}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:20px}
+canvas{display:block;width:100%;aspect-ratio:468/380;touch-action:pan-y}
+.lema{padding:12px 20px 18px;border-top:1px solid var(--linea)}
+h1{font-size:19px;line-height:1.35}.lema p{color:var(--mut);font-size:14px}
+.tpanel{display:flex;flex-direction:column}
+.term{flex:1 1 0;min-height:340px;overflow:auto;padding:16px 18px;font-size:14.5px;line-height:1.6;overflow-wrap:anywhere}
+.term b{color:var(--cy)}.term .ok{color:var(--em)}.term .m{color:var(--mut)}.term a{color:var(--cy)}
+.term div{white-space:pre-wrap}
+form{display:flex;gap:8px;align-items:center;border-top:1px solid var(--linea);padding:10px 18px;font-family:ui-monospace,Menlo,Consolas,monospace}
+form label{color:var(--em);white-space:nowrap;font-size:14.5px}
+form input{flex:1;min-width:0;background:none;border:0;color:var(--tx);font:16px ui-monospace,Menlo,Consolas,monospace;padding:6px 4px;caret-color:var(--cy)}
+.cmds{display:flex;flex-wrap:wrap;gap:8px;padding:0 18px 16px}
+.cmds button{padding:7px 11px;font-size:13px}
+section{margin-top:56px;scroll-margin-top:16px}
+h2{font-size:22px;margin-bottom:6px}h2::before{content:"$ ";color:var(--em)}
+.sub{color:var(--mut);max-width:62ch;margin-bottom:18px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+[aria-pressed=true]{background:var(--cy);border-color:var(--cy);color:var(--sobre);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.proy{padding:18px;display:flex;flex-direction:column;gap:8px;transition:border-color .2s,transform .2s}
+.proy:hover{border-color:var(--cy);transform:translateY(-3px)}
+.proy[hidden]{display:none}.proy h3{font-size:18px}.proy p{font-size:15px}.proy .mio{color:var(--mut)}
+.proy .st{font:13px ui-monospace,Menlo,Consolas,monospace;color:var(--vio);margin-top:auto}
+.proy a,footer a{color:var(--cy);font-weight:600;text-underline-offset:3px}
+.sprint{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.col{padding:0 0 14px}.cartas{display:grid;gap:8px;padding:14px 14px 0;min-height:190px;align-content:start}
+.carta{width:100%;text-align:left;font-family:inherit;font-size:15px;display:flex;justify-content:space-between;gap:12px;align-items:center;touch-action:manipulation}
+.carta small{color:var(--mut);white-space:nowrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px}
+.col.sobre{border-color:var(--cy)}
+.cap{height:10px;border-radius:5px;background:var(--linea);overflow:hidden;margin:16px 0 8px}.cap i{display:block;height:100%;width:0;background:var(--em);transition:width .3s,background .3s}
+.cap.mal i{background:#EF4444}
+.res{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+#fin{margin-top:14px;padding:14px 16px;border-left:3px solid var(--cy);background:var(--panel);border-radius:0 10px 10px 0}#fin:empty{display:none}
+footer{margin-top:64px;padding:26px 0 40px;border-top:1px solid var(--linea);display:flex;flex-wrap:wrap;gap:18px;color:var(--mut)}
+@media(max-width:820px){.hero,.sprint{grid-template-columns:minmax(0,1fr)}.term{flex:none;height:340px}.cartas{min-height:90px}header .ruta{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><i class="p" style="background:#F87171"></i><i class="p" style="background:#FBBF24"></i><i class="p" style="background:#34D399"></i><span class="ruta mono">amparito/perfil</span><button id="tema" type="button">Modo claro</button></header>
+<main>
+<div class="hero">
+ <div class="panel"><div class="lab">VISUAL.MAP <span>mueve el cursor por el mar</span></div>
+  <canvas id="mar" role="img" aria-label="Una persona rema un caballito de totora sobre un mar hecho de código"></canvas>
+  <div class="lema"><h1>Amparito Maximiliano Rodríguez</h1><p>Leo el mar antes de entrar. Toca el sol para cambiar el tema.</p></div></div>
+ <div class="panel tpanel"><div class="lab">SYSTEM.INFO <span>escribe «ayuda»</span></div>
+  <div class="term" id="sal" role="log" aria-live="polite" tabindex="0" aria-label="Salida de la terminal"></div>
+  <form id="f"><label for="q">amparito:~$</label><input id="q" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="send"></form>
+  <div class="cmds" id="cmds"></div></div>
+</div>
+<section id="proyectos"><h2>proyectos</h2><p class="sub">Filtra según lo que quieras ver de mi trabajo.</p><div class="filtros" id="filtros"></div><div class="grid" id="grid"></div></section>
+<section id="sprint"><h2>arma-el-sprint</h2><p class="sub">El equipo puede con 10 puntos en dos semanas y el cliente quiere todo. Arrastra o toca las tareas para decidir qué entra. Es un caso inventado.</p>
+ <div class="sprint"><div class="panel col" data-col="0"><div class="lab">PENDIENTE <span>esfuerzo · valor</span></div><div class="cartas"></div></div><div class="panel col" data-col="1"><div class="lab">SPRINT <span id="pts">0 de 10 puntos</span></div><div class="cartas"></div></div></div>
+ <div class="cap" id="cap"><i></i></div><div class="res"><span class="mono" id="est" aria-live="polite"></span><span><button type="button" id="reini">Reiniciar</button> <button type="button" id="entregar" aria-pressed="true">Entregar sprint</button></span></div><div id="fin" role="status"></div></section>
+<footer><a href="https://www.linkedin.com/in/amparito-maximiliano-rodriguez">LinkedIn</a><a href="https://github.com/amaximilianorodri">GitHub</a><span>Trujillo, Perú</span></footer>
+</main>
+<script>
+const S={"k": ["................e..........................................................", "...............................................................e...........", "...e........ssss...........................................................", ".........ssssssssss........................................................", "........sssssssssssss......................................................", ".......sssssssssssssss.....e....e..........................................", "......ssssssssssssssss.....................................................", "......sssssssssssssssss.....mmmmm..........................................", ".....esssssssssssssssss....mmmmmmm......e..e........e......................", "......sssssssssssssssss....mmmmmmm........e...e.mm.................bb......", ".......sssssssssssssss.....mmmmmmm.............mm..................bb......", ".......ssssssssssssss.......mmmmm..............mm.................bbb......", ".....e...sssssssssss.....e..................e.mm.............e....bb.......", "...........ssssss.........mmmmmmmm...........em.................ebbb.......", "...................e....mmmmmmmmmmmm.........mm..................bb........", "........................mmmmmmmmmmmmm........m......e...........bbb........", "...........e............mmmmmmmmmmmmmmm.....mm.................bbb.....e...", ".....e..................mmmmmmmmmmmmmmmm.mmmm.................bbbb.........", "........................mmmmmmmmmmmm.mmmmmmmm...............e.bbb..........", "........................mmmmmmmmmmmm..mmmmmm..................bbb..........", ".........................mmmmmmmmmm.......m....e............bbb............", ".........................mmmmmmmmmmm..e..mm..e.e...........bbbb............", ".............e......ee..mmmmmmmmmmmmmmmm.m..e..e.........bbbbb.............", "........................mmmmmmmmmmmm.mmmmmmm............bbbbb..............", "........................mmmmmmmmmmmmmmmmmmmmm...........bbbb...............", "........................mmmmmmmmmmmmmmmmmmmmmm......bbbb.bb................", "...........bbb.........mmmmmmmmmmmmmmmmmm.mmmmm..bbbbbbbb..................", "......bbbbbbbbbbbbbbbb..........mmm...m....mmmmmbbbbbbbb...................", "......bbbbbbbbbbbbbbbbbbb.bbbbbbbbbb.mmbbbbbmmmmmbbbbb.....................", ".......bbbbbbbbbbbbbbbbbb.bbbbbbbbbbmmbbbbbbbmmmbbbb.........e.............", ".........bbbbbbbbbbbbbbbb.bbbbbbbbmmmmbbbbbbbbbb.ee.................e......", "............bbbbbbbbbbbbb.bbbbbbbmmmm.bbbbbbb.........................e....", ".......................b..bbbbbbbmmmm......................................", "................................mmmm.......................................", "................................mmm........................................", "...............................mmm.........................................", "................................m..........................................", "...........................................................................", "...........................................................................", "..........................................................................."], "c": ["                \u00b7                                                          ", "                                                               +           ", "   +        1111                                                           ", "         1000101110                                                        ", "        1001111000001                                                      ", "       010011000010110     .    +                                          ", "      1001001000101010                                                     ", "      00111010101101100     #&8@@                                          ", "     \u00b710011100100000001    %@&&&&%      +  \u00b7        +                      ", "      11001001010000011    %#%&&8#        \u00b7   \u00b7 //                 #=      ", "       000011101101011     8#%####             //                  #=      ", "       10101101111000       888##              //                 =#=      ", "     +   00111101111     .                  + //             +    #\u2261       ", "           011101         @@@#%8#@           ./                 \u00b7#==       ", "                   +    8@&@#@##&#%@         //                  ==        ", "                        @8&@#%#%8#&&@        /      \u00b7           ==\u2261        ", "           +            #%&88%@@#8&&@#&     //                 ==\u2261     +   ", "     +                  %8#@%#8&&&#@@##8 #@8/                 \u2261\u2261==         ", "                        &&@8@#888@#@ 8#%##%#/               + \u2261\u2261=          ", "                        &#@&8%%%#%#@  &8&&//                  \u2261\u2261\u2261          ", "                         #%&%@%8#@@       /    +            =#\u2261            ", "                         @88%%88%%&8  .  //  + +           ====            ", "             .      \u00b7\u00b7  @@@@%&@&%&%&#8@@ /  \u00b7  \u00b7         =#===             ", "                        %%@%88%%&8&# #%%/@##            =\u2261\u2261##              ", "                        #&#%#8@%%#%8#8#%#&@@&           \u2261==#               ", "                        ##%8@@@%8%##%@&&%%&%&8      ==\u2261= \u2261=                ", "           \u2261#=         8&#%8%8@%&#@&&@&@& &##%#  #=#==\u2261=#                  ", "      #=\u2261=\u2261==#=\u2261##\u2261\u2261=#          @##   /    #&%##=###==\u2261\u2261                   ", "      #=#====\u2261#=\u2261\u2261=\u2261====\u2261 ====\u2261##\u2261=\u2261 //\u2261\u2261==####&8=\u2261\u2261#=                     ", "       \u2261\u2261\u2261\u2261=#==\u2261=\u2261\u2261==#=#= \u2261#==#\u2261===\u2261//==\u2261=\u2261\u2261=&%8==#=         +             ", "         =\u2261#\u2261#\u2261\u2261\u2261#\u2261==##== ===\u2261\u2261\u2261\u2261\u2261////=#\u2261==\u2261==\u2261= ..                 \u00b7      ", "            #\u2261=\u2261##=#\u2261=#=# \u2261=#====//// #=\u2261=#==                         +    ", "                       #  ==\u2261=\u2261#\u2261////                                      ", "                                ////                                       ", "                                ///                                        ", "                               ///                                         ", "                                /                                          ", "                                                                           ", "                                                                           ", "                                                                           "]};
+const $=s=>document.querySelector(s),R=document.documentElement,quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* tema */
+let C={};
+function tema(t){R.dataset.tema=t;$('#tema').textContent=t=='oscuro'?'Modo claro':'Modo oscuro';const e=getComputedStyle(R);for(const k of['sol','mar','fig','vio','est','cy','em'])C[k]=e.getPropertyValue('--'+k).trim();try{localStorage.tema=t}catch(e){}if(quieto)pinta(0)}
+const otro=()=>tema(R.dataset.tema=='oscuro'?'claro':'oscuro');
+/* mar */
+const cv=$('#mar'),g=cv.getContext('2d'),CO=75,RO=40,W=468,H=380,cw=W/CO,rh=370/RO,sql='SELECT~proceso,~dato~FROM~realidad~WHERE~problema~=~1~ORDER~BY~impacto;~--~';
+let bx=0,meta=0,px=-999,py=-999;
+function pinta(ms){const t=ms/1000,d=Math.min(2,devicePixelRatio||1),r=cv.clientWidth;if(!r)return;if(cv.width!=Math.round(r*d)){cv.width=Math.round(r*d);cv.height=Math.round(r*d*H/W)}
+ const k=cv.width/W;g.setTransform(k,0,0,k,0,0);g.clearRect(0,0,W,H);g.font='700 10.4px ui-monospace,Menlo,Consolas,monospace';g.textBaseline='middle';g.textAlign='center';
+ bx+=(meta-bx)*.05;const by=quieto?0:Math.sin(t*1.05)*3;
+ for(let r=0;r<RO;r++)for(let c=0;c<CO;c++){const q=S.k[r][c];if(q=='.')continue;let x=(c+.5)*cw,y=(r+.5)*rh+6,ch=S.c[r][c];
+  if(q=='s'){g.globalAlpha=.85;g.fillStyle=C.sol;if(!quieto&&(c*7+r*13+Math.floor(t*2))%23==0)ch=ch=='1'?'0':'1'}
+  else if(q=='e'){g.globalAlpha=.5+.5*Math.sin(t*1.3+c);g.fillStyle=C.est}
+  else{g.globalAlpha=1;g.fillStyle=q=='b'?C.vio:C.fig;x+=bx;y+=by}
+  g.fillText(ch,x,y)}
+ for(let r=29;r<RO+1;r++)for(let c=0;c<CO;c++){const x=(c+.5)*cw,y0=(r+.5)*rh+6,dist=Math.hypot(x-px,y0-py),on=dist<62;
+  if(y0<298+5*Math.sin(x/34+t*.8))continue;const o=S.k[r]?.[Math.round(c-bx/cw)];if(o=='b'||o=='m')continue;const w=Math.sin(x/21+r*1.9+t*(r%2?.7:-.7));if(w<-.8&&!on)continue;
+  const ch=w<-.55?'~':sql[(c+r*17+Math.floor(t*(r%2?1.4:-1.4))+sql.length*99)%sql.length];
+  g.globalAlpha=on?1:.88;g.fillStyle=on?C.em:C.mar;g.fillText(ch,x,y0+(on?Math.sin(dist/8-t*7)*4*(1-dist/62):0))}
+ g.globalAlpha=1}
+let vis=true;new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(cv);
+let ult=0;function bucle(ms){if(vis&&ms-ult>38){ult=ms;pinta(ms)}requestAnimationFrame(bucle)}
+const pos=e=>{const b=cv.getBoundingClientRect();return[(e.clientX-b.left)/b.width*W,(e.clientY-b.top)/b.height*H]},enSol=(x,y)=>Math.hypot(x-89,y-81)<56;
+cv.onpointermove=e=>{[px,py]=pos(e);meta=Math.max(-55,Math.min(40,(px-W/2)*.28));cv.style.cursor=enSol(px,py)?'pointer':'default'};
+cv.onpointerleave=()=>{px=py=-999;meta=0};cv.onclick=e=>{if(enSol(...pos(e)))otro()};$('#tema').onclick=otro;
+addEventListener('resize',()=>quieto&&pinta(0));
+/* datos */
+const P=[
+{id:'alerta',n:'Alerta Trujillo',a:['gestión','software'],d:'Los vecinos reportan incidencias en un mapa y un equipo las revisa.',m:'Módulos del portal, app instalable e integración de cambios del equipo.',s:'React · TypeScript · FastAPI · Supabase',l:[['Repositorio','https://github.com/SebastianHDC/Alerta-Trujillo']]},
+{id:'pingu',n:'PinguSistencia',a:['software','procesos'],d:'Asistencia y turnos para personal en sede y remoto de JMP PINGUS.',m:'Marcación, horarios, administración y acceso remoto.',s:'React Native · Expo · Supabase',l:[['Sitio (requiere cuenta)','https://pigusistencia.vercel.app']]},
+{id:'jmp',n:'Inventario JMP PINGUS',a:['procesos','software'],d:'Solicitudes, devoluciones y control de materiales de una empresa.',m:'Flujo de solicitudes, documentos PDF, perfiles y lógica de datos.',s:'React · TypeScript · PostgreSQL',l:[['Mi participación','https://github.com/amaximilianorodri/amaximilianorodri/blob/main/docs/jmp.md']]},
+{id:'ashakids',n:'ASHAKids',a:['educación','software'],d:'Plataforma de apoyo al lenguaje para niñas y niños, creada en equipo.',m:'Idea original, diseño de la landing y juegos de sonidos, palabras y ritmo.',s:'React · TypeScript · Express',l:[['Repositorio','https://github.com/sromansilva/ashakids-platform']]},
+{id:'edukids',n:'EduKids',a:['educación'],d:'Cuentos, canciones y juegos. Aquí empezó la idea de ASHAKids.',m:'Idea y desarrollo.',s:'HTML · CSS · JavaScript',l:[['Demo','https://amaximilianorodri.github.io/EduKids/'],['Repositorio','https://github.com/amaximilianorodri/EduKids']]},
+{id:'lifexperience',n:'LifeXperience',a:['educación'],d:'Simulaciones para practicar situaciones de la vida real.',m:'Propuesta y prototipo.',s:'Figma Make',l:[['Sitio','https://lifexperience.vercel.app']]},
+{id:'neuroecho',n:'NeuroEcho',a:['educación'],d:'Videojuego narrativo en pixel art creado en GAMELAB 4.0, sobre Threadbare.',m:'Diseño de la propuesta.',s:'Godot',l:[['Repositorio','https://github.com/Game-Lab-4-0-UTP-Group-7-Team-2/threadbare']]}];
+const el=(t,p={},...h)=>{const e=Object.assign(document.createElement(t),p);e.append(...h);return e},link=([t,u])=>el('a',{href:u,target:'_blank',rel:'noopener',textContent:t});
+P.forEach(p=>{const as=el('p');p.l.forEach((l,i)=>as.append(i?' · ':'',link(l)));p.e=el('article',{className:'panel proy'},el('h3',{textContent:p.n}),el('p',{textContent:p.d}),el('p',{className:'mio',textContent:'Mi parte: '+p.m}),el('p',{className:'st',textContent:p.s}),as);$('#grid').append(p.e)});
+const F=['todo','gestión','procesos','software','educación'];function filtra(f){P.forEach(p=>p.e.hidden=f!='todo'&&!p.a.includes(f));[...$('#filtros').children].forEach(b=>b.setAttribute('aria-pressed',b.textContent==f))}
+F.forEach(f=>$('#filtros').append(el('button',{type:'button',textContent:f,onclick:()=>filtra(f)})));filtra('todo');
+/* terminal: solo texto, sin interpretar HTML */
+const sal=$('#sal'),hist=[];let hi=0;
+const di=(...h)=>{sal.append(el('div',{},...h));sal.scrollTop=sal.scrollHeight},b=t=>el('b',{textContent:t}),m=t=>el('span',{className:'m',textContent:t});
+const K={
+ayuda(){[['sobre','quién soy'],['proyectos','lista de proyectos'],['ver <proyecto>','detalle, por ejemplo: ver alerta'],['gestion','cómo llevo un proyecto'],['stack','herramientas'],['ia','cómo uso la IA'],['sprint','juega a dirigir un sprint'],['tema','cambia entre claro y oscuro'],['contacto','conversemos'],['limpiar','borra la pantalla']].forEach(([a,t])=>di(b(a.padEnd(16)),t))},
+sobre(){di(b('NAME      '),'Amparito Maximiliano Rodríguez');di(b('IDENTITY  '),'Procesos, datos y software con IA');di(b('EDUCATION '),'Ingeniería de Sistemas e Informática, UTP Trujillo');di(b('FOCUS     '),'Gestión de proyectos, software, BI e IA aplicada');di(b('NOW       '),'Inventario y asistencia en JMP PINGUS (prácticas)')},
+proyectos(){P.forEach(p=>di(b(p.id.padEnd(15)),p.n));di(m('Escribe «ver» y el nombre, por ejemplo: ver ashakids'))},
+ver(a){const p=P.find(p=>a&&(p.id.startsWith(a)||nor(p.n).includes(a)));if(!p)return di('No encontré ese proyecto. Escribe «proyectos» para ver la lista.');di(b(p.n));di(p.d);di(m('Mi parte: '),p.m);di(m(p.s));const r=el('span');p.l.forEach((l,i)=>r.append(i?' · ':'',link(l)));di(r)},
+gestion(){['Entender     Converso y dibujo el proceso en BPMN','Planificar   Tareas pequeñas en Trello o Notion','Construir    Avances cortos con Scrum y Git','Probar       Muestro pronto y ajusto','Entregar     Desplegado y documentado'].forEach((x,i)=>di(el('span',{className:'ok',textContent:i+1+'. '}),x))},
+stack(){di(b('Código  '),'Python, TypeScript, JavaScript, React, React Native');di(b('Datos   '),'SQL Server, PostgreSQL, Supabase');di(b('Gestión '),'Scrum, BPMN, Trello, Notion, Figma');di(b('Entrega '),'Git, GitHub, Vercel')},
+ia(){di('Uso Claude y ChatGPT para analizar, planificar, automatizar y auditar. No entreno modelos propios, y reviso lo que devuelven.')},
+sprint(){di('Baja un poco: el equipo te espera.');$('#sprint').scrollIntoView()},
+tema(){otro();di('Tema '+R.dataset.tema+'.')},
+contacto(){di(link(['LinkedIn','https://www.linkedin.com/in/amparito-maximiliano-rodriguez']),' · ',link(['GitHub','https://github.com/amaximilianorodri']))},
+limpiar(){sal.textContent=''}};
+const nor=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim(),al={help:'ayuda',about:'sobre',ls:'proyectos',clear:'limpiar',contact:'contacto',theme:'tema',reto:'sprint'};
+function corre(x){const[c,...r]=nor(x).split(/\s+/);if(!c)return;di(el('span',{className:'ok',textContent:'amparito:~$ '}),x);const n=al[c]||c;Object.hasOwn(K,n)?K[n](r.join(' ')):di('No conozco «'+c+'». Escribe «ayuda» para ver las opciones.')}
+$('#f').onsubmit=e=>{e.preventDefault();const v=$('#q').value;if(v.trim()){hist.push(v);hi=hist.length}corre(v);$('#q').value=''};
+$('#q').onkeydown=e=>{if(e.key=='ArrowUp'||e.key=='ArrowDown'){e.preventDefault();hi=Math.max(0,Math.min(hist.length,hi+(e.key=='ArrowUp'?-1:1)));$('#q').value=hist[hi]||''}else if(e.key=='Tab'&&$('#q').value){const o=Object.keys(K).find(k=>k.startsWith(nor($('#q').value)));if(o&&o!=$('#q').value){e.preventDefault();$('#q').value=o}}};
+['sobre','proyectos','gestion','stack','ia','contacto','ayuda'].forEach(c=>$('#cmds').append(el('button',{type:'button',textContent:c,onclick:()=>corre(c)})));
+/* sprint */
+const T0=[['Iniciar sesión',3,8],['Registrar pedidos',4,10],['Modo oscuro',2,2],['Reporte para gerencia',3,7],['Animación de bienvenida',2,1],['Pruebas con usuarios',2,6],['Chat en vivo',6,5]];
+let T;const cols=document.querySelectorAll('.col');
+function dib(foco){cols.forEach((c,i)=>{const z=c.querySelector('.cartas');z.textContent='';T.forEach((t,j)=>{if(t.c!=i)return;const k=el('button',{type:'button',className:'carta',draggable:true,onclick:()=>mueve(j,1-i),ondragstart:e=>e.dataTransfer.setData('text/plain',j)},el('span',{textContent:t.n}),el('small',{textContent:t.p+' pts · valor '+t.v}));k.setAttribute('aria-label',`${t.n}, ${t.p} puntos, valor ${t.v}. ${i?'Quitar del sprint':'Agregar al sprint'}`);k.dataset.j=j;z.append(k)})});
+ const p=T.reduce((a,t)=>a+t.c*t.p,0);$('#pts').textContent=p+' de 10 puntos';$('#cap').classList.toggle('mal',p>10);$('#cap i').style.width=Math.min(100,p*10)+'%';$('#est').textContent=p>10?'Te pasaste por '+(p-10)+'. El equipo no llega.':p==10?'Capacidad completa.':'Quedan '+(10-p)+' puntos.';if(foco!=null)document.querySelector(`[data-j="${foco}"]`)?.focus()}
+function mueve(j,c){if(!T[j]||T[j].c==c)return;T[j].c=c;$('#fin').textContent='';dib(j)}
+function nuevo(){T=T0.map(([n,p,v])=>({n,p,v,c:0}));$('#fin').textContent='';dib()}
+cols.forEach((c,i)=>{c.ondragover=e=>{e.preventDefault();c.classList.add('sobre')};c.ondragleave=()=>c.classList.remove('sobre');c.ondrop=e=>{e.preventDefault();c.classList.remove('sobre');mueve(+e.dataTransfer.getData('text/plain'),i)}});
+const max=(()=>{let b=0;for(let x=0;x<1<<T0.length;x++){let p=0,v=0;T0.forEach((t,i)=>{if(x>>i&1){p+=t[1];v+=t[2]}});if(p<=10)b=Math.max(b,v)}return b})();
+$('#entregar').onclick=()=>{const p=T.reduce((a,t)=>a+t.c*t.p,0),v=T.reduce((a,t)=>a+t.c*t.v,0),pr=T[5].c;$('#fin').textContent=!p?'Aún no eliges tareas. Agrega al menos una.':p>10?'No llegaste a la fecha: aceptaste más de lo que el equipo podía. Saca lo de menor valor.':v==max?`Valor ${v} de ${max}. No hay mejor combinación: priorizaste valor y dijiste que no a tiempo.${pr?'':' Ojo: nadie probó con usuarios.'}`:`Entregaste a tiempo con valor ${v} de ${max}. Hay una combinación mejor. ¿Qué cambiarías?`};
+$('#reini').onclick=nuevo;nuevo();
+/* inicio */
+let t0='oscuro';try{t0=localStorage.tema||(matchMedia('(prefers-color-scheme:light)').matches?'claro':'oscuro')}catch(e){}
+tema(t0=='claro'?'claro':'oscuro');corre('sobre');di(m('Escribe «ayuda» o usa los botones de abajo.'));sal.scrollTop=0;
+if(quieto)pinta(0);else requestAnimationFrame(bucle);
+</script>
+</body></html>
