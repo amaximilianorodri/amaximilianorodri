@@ -13,7 +13,7 @@
 <a href="https://www.linkedin.com/in/amparito-maximiliano-rodriguez"><img src="assets/botones/linkedin.svg" height="42" alt="LinkedIn"></a>
 </p>
 
-Me interesa entender por qué un proceso se traba y construir algo que lo haga más simple. Hoy lo hago en mis prácticas, desarrollando el sistema de inventario de **JMP PINGUS**, y en proyectos de equipo sobre educación y seguridad ciudadana. Estudio Ingeniería de Sistemas e Informática en la **UTP, Trujillo**, y me muevo entre la gestión de proyectos, los datos y el código.
+Me interesa entender por qué un proceso se traba y construir algo que lo haga más simple. Hoy lo hago en mis prácticas, desarrollando los sistemas de inventario y asistencia de **JMP PINGUS**, y en proyectos de equipo sobre educación y seguridad ciudadana. Estudio Ingeniería de Sistemas e Informática en la **UTP, Trujillo**, y me muevo entre la gestión de proyectos, los datos y el código.
 
 <a name="areas"></a>
 
@@ -109,6 +109,27 @@ React · TypeScript · FastAPI · PostgreSQL · Supabase
 </details>
 
 <details>
+<summary><img src="assets/iconos/calendar-days.svg" width="20" height="20" align="absmiddle" alt=""> <strong>PinguSistencia</strong> · asistencia y turnos para una empresa</summary>
+<br>
+
+<img src="assets/proyectos/pingusistencia.webp" width="100%" alt="Pantalla de acceso de PinguSistencia.">
+
+Sistema de asistencia de JMP PINGUS para personal en sede y remoto, en web y móvil. Lo desarrollo en mis prácticas, junto con otro desarrollador.
+
+| Qué hice | Detalle |
+| --- | --- |
+| **Asistencia** | Marcación en oficina por GPS o Wi-Fi, observaciones de salida y rectificaciones |
+| **Turnos** | Asignación flexible de horarios semanales y filtro de trabajadores por sede |
+| **Administración** | Calendario del equipo, revisión de marcaciones y notificaciones |
+| **Acceso remoto** | Validación de dispositivos aprobados |
+
+React Native · Expo · TypeScript · Supabase · PostgreSQL · Vercel
+
+**[Abrir sitio](https://pigusistencia.vercel.app)** (requiere cuenta de la empresa; el código es privado)
+
+</details>
+
+<details>
 <summary><img src="assets/iconos/heart-handshake.svg" width="20" height="20" align="absmiddle" alt=""> <strong>ASHAKids</strong> · apoyo al lenguaje para niñas y niños</summary>
 <br>
 
@@ -159,7 +180,7 @@ Simulaciones e historias interactivas para entrenar habilidades antes de necesit
 | | Proyecto | Qué es | Mi aporte |
 | --- | --- | --- | --- |
 | <img src="assets/iconos/package.svg" width="24" height="24" align="absmiddle" alt=""> | [**JMP PINGUS**](docs/jmp.md) | Inventario de una empresa (código privado) | Solicitudes, devoluciones, PDF y datos |
-| <img src="assets/iconos/users.svg" width="24" height="24" align="absmiddle" alt=""> | **PIGUSISTENCIA** | Asistencia y turnos (código privado) | Desarrollo en equipo |
+| <img src="assets/iconos/calendar-days.svg" width="24" height="24" align="absmiddle" alt=""> | [**PinguSistencia**](https://pigusistencia.vercel.app) | Asistencia y turnos de una empresa (código privado) | Marcación, horarios, administración y acceso remoto |
 | <img src="assets/iconos/map-pin.svg" width="24" height="24" align="absmiddle" alt=""> | [**Alerta Trujillo**](https://github.com/SebastianHDC/Alerta-Trujillo) | Incidencias urbanas | Portal, app instalable e integración |
 | <img src="assets/iconos/heart-handshake.svg" width="24" height="24" align="absmiddle" alt=""> | [**ASHAKids**](https://github.com/sromansilva/ashakids-platform) | Apoyo al lenguaje infantil | Idea, diseño y juegos |
 | <img src="assets/iconos/brain.svg" width="24" height="24" align="absmiddle" alt=""> | [**MirrorMind**](https://github.com/amaximilianorodri/MirrorMind) | Bienestar emocional, prototipo | Configuración inicial en Azure Pipelines |
@@ -235,7 +256,7 @@ Cumples la fecha, pero el cliente recibe algo que ya no le sirve del todo. **Pru
 ## <img src="assets/iconos/wrench.svg" width="28" height="28" align="absmiddle" alt=""> Herramientas
 
 **Programación**<br>
-<img src="assets/herramientas/python.svg" height="36" alt="Python"> <img src="assets/herramientas/typescript.svg" height="36" alt="TypeScript"> <img src="assets/herramientas/javascript.svg" height="36" alt="JavaScript"> <img src="assets/herramientas/react.svg" height="36" alt="React"> <img src="assets/herramientas/tailwind.svg" height="36" alt="Tailwind CSS"> <img src="assets/herramientas/html.svg" height="36" alt="HTML"> <img src="assets/herramientas/css.svg" height="36" alt="CSS">
+<img src="assets/herramientas/python.svg" height="36" alt="Python"> <img src="assets/herramientas/typescript.svg" height="36" alt="TypeScript"> <img src="assets/herramientas/javascript.svg" height="36" alt="JavaScript"> <img src="assets/herramientas/react.svg" height="36" alt="React"> <img src="assets/herramientas/reactnative.svg" height="36" alt="React Native"> <img src="assets/herramientas/tailwind.svg" height="36" alt="Tailwind CSS"> <img src="assets/herramientas/html.svg" height="36" alt="HTML"> <img src="assets/herramientas/css.svg" height="36" alt="CSS">
 
 **Bases de datos**<br>
 <img src="assets/herramientas/sqlserver.svg" height="36" alt="SQL Server"> <img src="assets/herramientas/postgresql.svg" height="36" alt="PostgreSQL"> <img src="assets/herramientas/supabase.svg" height="36" alt="Supabase">

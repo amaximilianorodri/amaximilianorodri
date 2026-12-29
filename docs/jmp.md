@@ -15,4 +15,6 @@ El sistema es un trabajo de equipo.
 
 React, TypeScript, Tailwind CSS, Vite, Supabase, PostgreSQL y pdf-lib.
 
+También desarrollo **PinguSistencia**, el [sistema de asistencia](https://pigusistencia.vercel.app) de la misma empresa. Ambos comparten acceso y base de datos en Supabase.
+
 [Volver al perfil](../README.md)
