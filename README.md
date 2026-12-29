@@ -11,7 +11,7 @@
 
 Busco dónde se traba un proceso y construyo algo que lo haga más simple.
 
-🎯 **Hay 7 mini retos escondidos en este perfil. ¿Cuántos aciertas a la primera?**
+🎯 **Hay un mini reto en cada sección. ¿Cuántos aciertas a la primera?**
 
 <a name="gestion"></a>
 
@@ -25,7 +25,7 @@ Dibujo el proceso en **BPMN**, ordeno las tareas en **Trello** o **Notion** y av
 <summary>🎯 <strong>Mini reto</strong></summary>
 <br>
 
-**Faltan dos semanas para entregar y el cliente pide una función nueva. ¿Qué haces?**
+<strong>Faltan dos semanas para entregar y el cliente pide una función nueva. ¿Qué haces?</strong>
 
 <details>
 <summary>A. Digo que sí a todo</summary>
@@ -80,11 +80,104 @@ Un equipo revisa cada reporte antes de darlo por verificado.
 
 </details>
 
+<br>
+
+<a href="https://pigusistencia.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portadas/pingu-oscuro.svg"><img src="assets/portadas/pingu-claro.svg" width="760" alt="PinguSistencia. Asistencia y turnos, en web y móvil."></picture></a>
+
+<details>
+<summary>🔎 <strong>Qué hice en PinguSistencia</strong></summary>
+<br>
+
+<img src="assets/proyectos/pingusistencia.webp" width="640" alt="Pantalla de acceso de PinguSistencia.">
+
+Lo desarrollo en mis prácticas en JMP PINGUS, junto con otro desarrollador.
+
+**Asistencia:** marcación por GPS o Wi-Fi y rectificaciones<br>
+**Turnos:** horarios semanales flexibles y filtro por sede<br>
+**Acceso remoto:** validación de dispositivos aprobados
+
+`React Native` `Expo` `TypeScript` `Supabase`
+
+El sitio requiere cuenta de la empresa y el código es privado.
+
+</details>
+
+<br>
+
+<a href="docs/jmp.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portadas/jmp-oscuro.svg"><img src="assets/portadas/jmp-claro.svg" width="760" alt="Inventario JMP PINGUS. Materiales, solicitudes y devoluciones."></picture></a>
+
+<details>
+<summary>🔎 <strong>Qué hice en Inventario JMP PINGUS</strong></summary>
+<br>
+
+**Flujo:** solicitudes y devoluciones de materiales<br>
+**Documentos:** generación de PDF<br>
+**Datos:** perfiles de usuario y servicios
+
+`React` `TypeScript` `Supabase` `pdf-lib`
+
+Trabajo de equipo con código privado. [Más sobre mi parte](docs/jmp.md)
+
+</details>
+
+<br>
+
+<a href="https://github.com/sromansilva/ashakids-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portadas/ashakids-oscuro.svg"><img src="assets/portadas/ashakids-claro.svg" width="760" alt="ASHAKids. Juegos que apoyan el lenguaje infantil."></picture></a>
+
+<details>
+<summary>🔎 <strong>Qué hice en ASHAKids</strong></summary>
+<br>
+
+Empezó en casa, acompañando a mis hermanitos. [Lee la historia](docs/ashakids.md)
+
+**Diseño:** [landing](https://github.com/sromansilva/ashakids-platform/commit/5dacd55), [acceso](https://github.com/sromansilva/ashakids-platform/commit/018dc42) y [panel](https://github.com/sromansilva/ashakids-platform/commit/5312b27)<br>
+**Juegos:** [sonidos](https://github.com/sromansilva/ashakids-platform/commit/e54c480), [palabras](https://github.com/sromansilva/ashakids-platform/commit/fb2dbb9) y [ritmo](https://github.com/sromansilva/ashakids-platform/commit/e2ba445)
+
+`React` `TypeScript` `Express` `PostgreSQL`
+
+</details>
+
+<br>
+
+<a href="https://amaximilianorodri.github.io/EduKids/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portadas/edukids-oscuro.svg"><img src="assets/portadas/edukids-claro.svg" width="760" alt="EduKids. Cuentos, canciones y juegos web."></picture></a>
+
+<details>
+<summary>🔎 <strong>Qué hice en EduKids</strong></summary>
+<br>
+
+<img src="assets/proyectos/edukids.webp" width="640" alt="Página de inicio de EduKids.">
+
+La primera versión de la idea que hoy es ASHAKids, hecha por mí.
+
+`HTML` `CSS` `JavaScript`
+
+[Ver el código](https://github.com/amaximilianorodri/EduKids)
+
+</details>
+
+<br>
+
+<a href="https://lifexperience.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portadas/lifexperience-oscuro.svg"><img src="assets/portadas/lifexperience-claro.svg" width="760" alt="LifeXperience. Practica situaciones de la vida real."></picture></a>
+
+<details>
+<summary>🔎 <strong>Qué hice en LifeXperience</strong></summary>
+<br>
+
+<img src="assets/proyectos/lifexperience.webp" width="640" alt="Pantalla de bienvenida de LifeXperience.">
+
+Trabajé en la propuesta y el prototipo.
+
+[Prototipo en Figma](https://www.figma.com/make/PEM0hl8lFPZMcPFT7gFbYG/Next-steps-discussion)
+
+</details>
+
+<br>
+
 <details>
 <summary>🎯 <strong>Mini reto</strong></summary>
 <br>
 
-**Llegan 40 reportes del mismo bache. ¿Cómo los muestras?**
+<strong>Llegan 40 reportes del mismo bache. ¿Cómo los muestras?</strong>
 
 <details>
 <summary>A. Un pin por cada reporte</summary>
@@ -112,259 +205,6 @@ Un equipo revisa cada reporte antes de darlo por verificado.
 
 </details>
 
-<br>
-
-<a href="https://pigusistencia.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portadas/pingu-oscuro.svg"><img src="assets/portadas/pingu-claro.svg" width="760" alt="PinguSistencia. Asistencia y turnos, en web y móvil."></picture></a>
-
-<details>
-<summary>🔎 <strong>Qué hice en PinguSistencia</strong></summary>
-<br>
-
-<img src="assets/proyectos/pingusistencia.webp" width="640" alt="Pantalla de acceso de PinguSistencia.">
-
-Lo desarrollo en mis prácticas en JMP PINGUS, junto con otro desarrollador.
-
-**Asistencia:** marcación por GPS o Wi-Fi y rectificaciones<br>
-**Turnos:** horarios semanales flexibles y filtro por sede<br>
-**Acceso remoto:** validación de dispositivos aprobados
-
-`React Native` `Expo` `TypeScript` `Supabase`
-
-El sitio requiere cuenta de la empresa y el código es privado.
-
-</details>
-
-<details>
-<summary>🎯 <strong>Mini reto</strong></summary>
-<br>
-
-**Alguien marca su entrada, pero el GPS lo ubica a 300 metros de la sede. ¿Qué haces?**
-
-<details>
-<summary>A. Rechazo la marcación</summary>
-<br>
-
-🔁 **Casi.** Si el GPS falló, esa persona pierde su día.
-
-</details>
-
-<details>
-<summary>B. La acepto sin más</summary>
-<br>
-
-🔁 **Casi.** El control de asistencia deja de servir.
-
-</details>
-
-<details>
-<summary>C. La registro con una observación para revisarla</summary>
-<br>
-
-✅ **¡Bien!** Nadie pierde su marcación y una persona decide con el contexto.
-
-</details>
-
-</details>
-
-<br>
-
-<a href="docs/jmp.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portadas/jmp-oscuro.svg"><img src="assets/portadas/jmp-claro.svg" width="760" alt="Inventario JMP PINGUS. Materiales, solicitudes y devoluciones."></picture></a>
-
-<details>
-<summary>🔎 <strong>Qué hice en Inventario JMP PINGUS</strong></summary>
-<br>
-
-**Flujo:** solicitudes y devoluciones de materiales<br>
-**Documentos:** generación de PDF<br>
-**Datos:** perfiles de usuario y servicios
-
-`React` `TypeScript` `Supabase` `pdf-lib`
-
-Trabajo de equipo con código privado. [Más sobre mi parte](docs/jmp.md)
-
-</details>
-
-<details>
-<summary>🎯 <strong>Mini reto</strong></summary>
-<br>
-
-**El sistema dice 12 cascos y en el estante hay 10. ¿Qué haces primero?**
-
-<details>
-<summary>A. Reviso los últimos movimientos</summary>
-<br>
-
-✅ **¡Bien!** Ahí suele estar la salida o la devolución que faltó registrar.
-
-</details>
-
-<details>
-<summary>B. Cambio el 12 por un 10</summary>
-<br>
-
-🔁 **Casi.** El número cuadra hoy, pero la causa sigue ahí.
-
-</details>
-
-<details>
-<summary>C. Pido contar todo el almacén</summary>
-<br>
-
-🔁 **Casi.** Tomará el día entero y quizá era un solo registro.
-
-</details>
-
-</details>
-
-<br>
-
-<a href="https://github.com/sromansilva/ashakids-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portadas/ashakids-oscuro.svg"><img src="assets/portadas/ashakids-claro.svg" width="760" alt="ASHAKids. Juegos que apoyan el lenguaje infantil."></picture></a>
-
-<details>
-<summary>🔎 <strong>Qué hice en ASHAKids</strong></summary>
-<br>
-
-Empezó en casa, acompañando a mis hermanitos. [Lee la historia](docs/ashakids.md)
-
-**Diseño:** [landing](https://github.com/sromansilva/ashakids-platform/commit/5dacd55), [acceso](https://github.com/sromansilva/ashakids-platform/commit/018dc42) y [panel](https://github.com/sromansilva/ashakids-platform/commit/5312b27)<br>
-**Juegos:** [sonidos](https://github.com/sromansilva/ashakids-platform/commit/e54c480), [palabras](https://github.com/sromansilva/ashakids-platform/commit/fb2dbb9) y [ritmo](https://github.com/sromansilva/ashakids-platform/commit/e2ba445)
-
-`React` `TypeScript` `Express` `PostgreSQL`
-
-</details>
-
-<details>
-<summary>🎯 <strong>Mini reto</strong></summary>
-<br>
-
-**¿Cuál empieza con el mismo sonido que «sapo»?**
-
-<details>
-<summary>A. 🐱 Gato</summary>
-<br>
-
-🔁 **Casi.** Gato empieza con G. Dilo en voz alta y compara.
-
-</details>
-
-<details>
-<summary>B. ☀️ Sol</summary>
-<br>
-
-✅ **¡Bien!** Sssapo, sssol. ¡Suenan igual al inicio!
-
-</details>
-
-<details>
-<summary>C. 🏠 Casa</summary>
-<br>
-
-🔁 **Casi.** Tiene una S, pero en medio.
-
-</details>
-
-</details>
-
-<br>
-
-<a href="https://amaximilianorodri.github.io/EduKids/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portadas/edukids-oscuro.svg"><img src="assets/portadas/edukids-claro.svg" width="760" alt="EduKids. Cuentos, canciones y juegos web."></picture></a>
-
-<details>
-<summary>🔎 <strong>Qué hice en EduKids</strong></summary>
-<br>
-
-<img src="assets/proyectos/edukids.webp" width="640" alt="Página de inicio de EduKids.">
-
-La primera versión de la idea que hoy es ASHAKids, hecha por mí.
-
-`HTML` `CSS` `JavaScript`
-
-[Ver el código](https://github.com/amaximilianorodri/EduKids)
-
-</details>
-
-<details>
-<summary>🎯 <strong>Mini reto</strong></summary>
-<br>
-
-**¿Qué figura sigue? 🔺🔵 🔺🔺🔵 🔺🔺🔺 ❓**
-
-<details>
-<summary>A. 🔺 Triángulo</summary>
-<br>
-
-🔁 **Casi.** Ya van tres, y cada grupo suma solo uno.
-
-</details>
-
-<details>
-<summary>B. 🔵 Círculo</summary>
-<br>
-
-✅ **¡Bien!** Cada grupo suma un triángulo y termina en círculo.
-
-</details>
-
-<details>
-<summary>C. 🟩 Cuadrado</summary>
-<br>
-
-🔁 **Casi.** Todavía no aparece ninguno en la serie.
-
-</details>
-
-</details>
-
-<br>
-
-<a href="https://lifexperience.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portadas/lifexperience-oscuro.svg"><img src="assets/portadas/lifexperience-claro.svg" width="760" alt="LifeXperience. Practica situaciones de la vida real."></picture></a>
-
-<details>
-<summary>🔎 <strong>Qué hice en LifeXperience</strong></summary>
-<br>
-
-<img src="assets/proyectos/lifexperience.webp" width="640" alt="Pantalla de bienvenida de LifeXperience.">
-
-Trabajé en la propuesta y el prototipo.
-
-[Prototipo en Figma](https://www.figma.com/make/PEM0hl8lFPZMcPFT7gFbYG/Next-steps-discussion)
-
-</details>
-
-<details>
-<summary>🎯 <strong>Mini reto</strong></summary>
-<br>
-
-**En una entrevista te preguntan algo que no sabes. ¿Qué respondes?**
-
-<details>
-<summary>A. Invento algo que suene bien</summary>
-<br>
-
-🔁 **Casi.** La siguiente pregunta lo descubre.
-
-</details>
-
-<details>
-<summary>B. Me quedo en silencio</summary>
-<br>
-
-🔁 **Casi.** Nadie llega a saber cómo piensas.
-
-</details>
-
-<details>
-<summary>C. Digo que no lo sé y cómo lo averiguaría</summary>
-<br>
-
-✅ **¡Bien!** Muestras honestidad y tu forma de resolver.
-
-</details>
-
-</details>
-
-<br>
-
 <a name="colaboraciones"></a>
 
 ## <a href="#colaboraciones"><img src="assets/iconos/users.svg" width="28" height="28" align="absmiddle" alt=""></a> También he colaborado en
@@ -376,6 +216,38 @@ Trabajé en la propuesta y el prototipo.
 
 💡 **Ideas en prototipo:** [MANKA+](https://www.figma.com/proto/E2MQIJzdnrB3AHdduSVq4r/Manka-3.0?node-id=22-2&starting-point-node-id=22%3A2), para organizar ollas comunes, y [LOOKMI](https://www.figma.com/make/QWhvi0W8B2Do0OfQGDDvJZ/Idea-Development-Support), para probar estilos en el avatar de tu mascota.
 
+<details>
+<summary>🎯 <strong>Mini reto</strong></summary>
+<br>
+
+<strong>En un juego, muchas personas se atascan en el mismo nivel. ¿Qué haces?</strong>
+
+<details>
+<summary>A. Les muestro la solución</summary>
+<br>
+
+🔁 **Casi.** Avanzan, pero ya no descubren nada.
+
+</details>
+
+<details>
+<summary>B. Doy una pista según lo que intentaron</summary>
+<br>
+
+✅ **¡Bien!** Sigue siendo su logro y no abandonan el juego.
+
+</details>
+
+<details>
+<summary>C. Lo dejo así, es parte del juego</summary>
+<br>
+
+🔁 **Casi.** Si nadie pasa de ahí, nadie ve el resto.
+
+</details>
+
+</details>
+
 <a name="actividad"></a>
 
 ## <a href="#actividad"><img src="assets/iconos/rocket.svg" width="28" height="28" align="absmiddle" alt=""></a> Mi actividad
@@ -383,6 +255,38 @@ Trabajé en la propuesta y el prototipo.
 <a href="https://amaximilianorodri.github.io/amaximilianorodri/#contribuciones"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nave-oscuro.svg"><img src="assets/nave-claro.svg" width="760" alt="Calendario de contribuciones: una nave dispara a los días con actividad."></picture></a>
 
 [Toma el control de la nave](https://amaximilianorodri.github.io/amaximilianorodri/#contribuciones)
+
+<details>
+<summary>🎯 <strong>Mini reto</strong></summary>
+<br>
+
+<strong>En el calendario, ¿qué significa un cuadro de color más intenso?</strong>
+
+<details>
+<summary>A. Que ese día trabajé más horas</summary>
+<br>
+
+🔁 **Casi.** GitHub no mide horas.
+
+</details>
+
+<details>
+<summary>B. Que ese día hubo más contribuciones</summary>
+<br>
+
+✅ **¡Bien!** Commits, pull requests y otros aportes suman al color.
+
+</details>
+
+<details>
+<summary>C. Que ese día abrí un proyecto nuevo</summary>
+<br>
+
+🔁 **Casi.** Crear un repositorio cuenta, pero como un aporte más.
+
+</details>
+
+</details>
 
 <a name="herramientas"></a>
 
@@ -392,8 +296,40 @@ Trabajé en la propuesta y el prototipo.
 
 Uso **Claude** y **ChatGPT** para investigar, planificar y revisar. Me formé en Prompting Responsable (Microsoft, Founderz y Santander, 2026).
 
+<details>
+<summary>🎯 <strong>Mini reto</strong></summary>
+<br>
+
+<strong>¿Qué devuelve <code>SELECT * FROM retos WHERE resuelto = 0</code>?</strong>
+
+<details>
+<summary>A. Los retos que ya resolviste</summary>
+<br>
+
+🔁 **Casi.** Esos tendrían resuelto = 1.
+
+</details>
+
+<details>
+<summary>B. Nada, borra la tabla</summary>
+<br>
+
+🔁 **Casi.** SELECT solo lee. Para borrar una tabla se usa DROP.
+
+</details>
+
+<details>
+<summary>C. Los retos que te faltan</summary>
+<br>
+
+✅ **¡Bien!** El filtro deja solo los que siguen en 0.
+
+</details>
+
+</details>
+
 ---
 
-**¿Acertaste los 7?** [Cuéntamelo por LinkedIn](https://www.linkedin.com/in/amparito-maximiliano-rodriguez)
+**¿Acertaste los 5?** [Cuéntamelo por LinkedIn](https://www.linkedin.com/in/amparito-maximiliano-rodriguez)
 
 </div>
