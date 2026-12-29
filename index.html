@@ -24,6 +24,7 @@ button:hover{border-color:var(--cy)}button:active{transform:translateY(1px)}
 .lab span{color:var(--mut);font-weight:400;letter-spacing:0;text-align:right}
 .hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:20px}
 canvas{display:block;width:100%;aspect-ratio:468/380;touch-action:pan-y}
+#nave{aspect-ratio:auto;cursor:crosshair}.ctl button{min-height:42px;touch-action:manipulation;user-select:none}
 .lema{padding:12px 20px 18px;border-top:1px solid var(--linea)}
 h1{font-size:19px;line-height:1.35}.lema p{color:var(--mut);font-size:14px}
 .tpanel{display:flex;flex-direction:column}
@@ -76,6 +77,10 @@ footer{margin-top:64px;padding:26px 0 40px;border-top:1px solid var(--linea);dis
 <section id="sprint"><h2>arma-el-sprint</h2><p class="sub">El equipo puede con 10 puntos en dos semanas y el cliente quiere todo. Arrastra o toca las tareas para decidir qué entra. Es un caso inventado.</p>
  <div class="sprint"><div class="panel col" data-col="0"><div class="lab">PENDIENTE <span>esfuerzo · valor</span></div><div class="cartas"></div></div><div class="panel col" data-col="1"><div class="lab">SPRINT <span id="pts">0 de 10 puntos</span></div><div class="cartas"></div></div></div>
  <div class="cap" id="cap"><i></i></div><div class="res"><span class="mono" id="est" aria-live="polite"></span><span><button type="button" id="reini">Reiniciar</button> <button type="button" id="entregar" aria-pressed="true">Entregar sprint</button></span></div><div id="fin" role="status"></div></section>
+<section id="contribuciones"><h2>mis-contribuciones</h2><p class="sub">Cada cuadro de color es un día real de trabajo en GitHub. Los más intensos necesitan más disparos.</p>
+ <div class="panel"><div class="lab">CONTRIBUCIONES <span id="cinfo"></span></div><canvas id="nave" tabindex="0" role="img" aria-label="Juego: una nave dispara a los días con contribuciones"></canvas></div>
+ <div class="res" style="margin-top:12px"><span class="mono" id="cest" role="status"></span><span class="ctl"><button type="button" id="izq" aria-label="Mover a la izquierda">◀</button> <button type="button" id="fuego">Disparar</button> <button type="button" id="der" aria-label="Mover a la derecha">▶</button> <button type="button" id="otra">Reiniciar</button></span></div>
+ <p class="sub" style="margin:10px 0 0;font-size:14px">Mueve el cursor o el dedo sobre el tablero y toca para disparar. Con teclado: flechas y espacio.</p></section>
 <footer><a href="https://www.linkedin.com/in/amparito-maximiliano-rodriguez">LinkedIn</a><a href="https://github.com/amaximilianorodri">GitHub</a><span>Trujillo, Perú</span></footer>
 </main>
 <script>
@@ -83,7 +88,7 @@ const S={"k":["..........................z....................z.................
 const $=s=>document.querySelector(s),R=document.documentElement,quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
 /* tema */
 let C={};
-function tema(t){R.dataset.tema=t;$('#tema').textContent=t=='oscuro'?'Modo claro':'Modo oscuro';const e=getComputedStyle(R);for(const k of['sol','mar','fig','vio','est','cy','em'])C[k]=e.getPropertyValue('--'+k).trim();try{localStorage.tema=t}catch(e){}if(quieto)pinta(0)}
+function tema(t){R.dataset.tema=t;$('#tema').textContent=t=='oscuro'?'Modo claro':'Modo oscuro';const e=getComputedStyle(R);for(const k of['sol','mar','fig','vio','est','cy','em','mut'])C[k]=e.getPropertyValue('--'+k).trim();try{localStorage.tema=t}catch(e){}if(quieto)pinta(0)}
 const otro=()=>tema(R.dataset.tema=='oscuro'?'claro':'oscuro');
 /* retrato */
 const cv=$('#retrato'),g=cv.getContext('2d'),CO=S.k[0].length,RO=S.k.length,W=468,H=380,cw=W/CO,rh=370/RO,ruido='01<>/{}[]=+*#%&$;';
@@ -120,7 +125,7 @@ F.forEach(f=>$('#filtros').append(el('button',{type:'button',textContent:f,oncli
 const sal=$('#sal'),hist=[];let hi=0;
 const di=(...h)=>{sal.append(el('div',{},...h));sal.scrollTop=sal.scrollHeight},b=t=>el('b',{textContent:t}),m=t=>el('span',{className:'m',textContent:t});
 const K={
-ayuda(){[['sobre','quién soy'],['proyectos','lista de proyectos'],['ver <proyecto>','detalle, por ejemplo: ver alerta'],['gestion','cómo llevo un proyecto'],['stack','herramientas'],['ia','cómo uso la IA'],['sprint','juega a dirigir un sprint'],['tema','cambia entre claro y oscuro'],['contacto','conversemos'],['limpiar','borra la pantalla']].forEach(([a,t])=>di(b(a.padEnd(16)),t))},
+ayuda(){[['sobre','quién soy'],['proyectos','lista de proyectos'],['ver <proyecto>','detalle, por ejemplo: ver alerta'],['gestion','cómo llevo un proyecto'],['stack','herramientas'],['ia','cómo uso la IA'],['sprint','juega a dirigir un sprint'],['jugar','pilota la nave por mis contribuciones'],['tema','cambia entre claro y oscuro'],['contacto','conversemos'],['limpiar','borra la pantalla']].forEach(([a,t])=>di(b(a.padEnd(16)),t))},
 sobre(){di(b('NAME      '),'Amparito Maximiliano Rodríguez');di(b('IDENTITY  '),'Procesos, datos y software con IA');di(b('EDUCATION '),'Ingeniería de Sistemas e Informática, UTP Trujillo');di(b('FOCUS     '),'Gestión de proyectos, software, BI e IA aplicada');di(b('NOW       '),'Inventario y asistencia en JMP PINGUS (prácticas)')},
 proyectos(){P.forEach(p=>di(b(p.id.padEnd(15)),p.n));di(m('Escribe «ver» y el nombre, por ejemplo: ver ashakids'))},
 ver(a){const p=P.find(p=>a&&(p.id.startsWith(a)||nor(p.n).includes(a)));if(!p)return di('No encontré ese proyecto. Escribe «proyectos» para ver la lista.');di(b(p.n));di(p.d);di(m('Mi parte: '),p.m);di(m(p.s));const r=el('span');p.l.forEach((l,i)=>r.append(i?' · ':'',link(l)));di(r)},
@@ -128,6 +133,7 @@ gestion(){['Entender     Converso y dibujo el proceso en BPMN','Planificar   Tar
 stack(){di(b('Código  '),'Python, TypeScript, JavaScript, React, React Native');di(b('Datos   '),'SQL Server, PostgreSQL, Supabase');di(b('Gestión '),'Scrum, BPMN, Trello, Notion, Figma');di(b('Entrega '),'Git, GitHub, Vercel')},
 ia(){di('Uso Claude y ChatGPT para analizar, planificar, automatizar y auditar. No entreno modelos propios, y reviso lo que devuelven.')},
 sprint(){di('Baja un poco: el equipo te espera.');$('#sprint').scrollIntoView()},
+jugar(){di('Motores listos.');$('#contribuciones').scrollIntoView();$('#nave').focus({preventScroll:true})},
 tema(){otro();di('Tema '+R.dataset.tema+'.')},
 contacto(){di(link(['LinkedIn','https://www.linkedin.com/in/amparito-maximiliano-rodriguez']),' · ',link(['GitHub','https://github.com/amaximilianorodri']))},
 limpiar(){sal.textContent=''}};
@@ -147,9 +153,40 @@ cols.forEach((c,i)=>{c.ondragover=e=>{e.preventDefault();c.classList.add('sobre'
 const max=(()=>{let b=0;for(let x=0;x<1<<T0.length;x++){let p=0,v=0;T0.forEach((t,i)=>{if(x>>i&1){p+=t[1];v+=t[2]}});if(p<=10)b=Math.max(b,v)}return b})();
 $('#entregar').onclick=()=>{const p=T.reduce((a,t)=>a+t.c*t.p,0),v=T.reduce((a,t)=>a+t.c*t.v,0),pr=T[5].c;$('#fin').textContent=!p?'Aún no eliges tareas. Agrega al menos una.':p>10?'No llegaste a la fecha: aceptaste más de lo que el equipo podía. Saca lo de menor valor.':v==max?`Valor ${v} de ${max}. No hay mejor combinación: priorizaste valor y dijiste que no a tiempo.${pr?'':' Ojo: nadie probó con usuarios.'}`:`Entregaste a tiempo con valor ${v} de ${max}. Hay una combinación mejor. ¿Qué cambiarías?`};
 $('#reini').onclick=nuevo;nuevo();
+/* nave */
+let DC={"total":75,"desde":"2025-12-28","semanas":[[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,2],[1,0,1,2,0,1,0],[1,3,0,3,1,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,4,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,2,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,1,0]]};
+const nv=$('#nave'),n2=nv.getContext('2d'),LV={oscuro:['#1E293B','#115E50','#12906F','#25C795','#7BF3C8'],claro:['#D8E4F3','#93DEC4','#45C098','#149470','#065F46']},ME=['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
+let J,tecla={},auto=!quieto;
+function armar(){const an=nv.clientWidth||840,ns=an<620?26:53,tot=DC.semanas.length,ini=Math.max(0,tot-ns),sem=DC.semanas.slice(ini),W=an,ps=(W-32)/sem.length,alto=Math.round(34+ps*7+Math.max(90,ps*5));
+ J={W,H:alto,ps,sem,ini,x:W/2,mx:W/2,b:[],e:[],cel:[],ult:0,fin:false,t:0};sem.forEach((s,i)=>s.forEach((n,r)=>{if(n!=null)J.cel.push({x:16+i*ps,y:32+r*ps,n,v:n})}));J.obj=J.cel.filter(c=>c.n).length;nv.style.height=alto+'px';const d=Math.min(2,devicePixelRatio||1);nv.width=W*d;nv.height=alto*d;n2.setTransform(d,0,0,d,0,0);
+ $('#cinfo').textContent=DC.total+' en el último año';marca();dn(0)}
+function marca(){const q=J.cel.filter(c=>c.v).length;J.fin=!q;$('#cest').textContent=J.fin?`¡Despejado! ${J.obj} días activos y ${DC.total} contribuciones en el último año.`:auto?'Piloto automático. Toma el control cuando quieras.':`Faltan ${q} de ${J.obj} días.`}
+function mando(){if(auto){auto=false;marca()}}
+function dispara(){if(J.fin||performance.now()-J.ult<170)return;J.ult=performance.now();J.b.push({x:J.x,y:J.H-44})}
+function dn(dt){const c=n2,l=LV[R.dataset.tema],s=J.ps*.8;c.clearRect(0,0,J.W,J.H);c.font='11px ui-monospace,Menlo,Consolas,monospace';c.fillStyle=C.mut;let pm=-1,ux=-99;const d0=+new Date(DC.desde+'T00:00:00Z');J.sem.forEach((_,i)=>{const m=new Date(d0+(J.ini+i)*6048e5).getUTCMonth(),x=16+i*J.ps;if(m!=pm&&new Date(d0+(J.ini+i+1)*6048e5).getUTCMonth()==m&&x-ux>34&&x<J.W-30){c.fillText(ME[m],x,22);ux=x}pm=m});
+ for(const q of J.cel){c.fillStyle=l[q.v];c.beginPath();c.roundRect(q.x,q.y,s,s,s*.22);c.fill()}
+ c.fillStyle=C.cy;for(const b of J.b)c.fillRect(b.x-1.5,b.y-5,3,10);
+ for(const e of J.e){c.globalAlpha=Math.max(0,e.l);c.fillStyle=e.c;c.fillRect(e.x-1.5,e.y-1.5,3,3)}c.globalAlpha=1;
+ const y=J.H-28,k=Math.max(.9,Math.min(1.25,J.W/800));c.save();c.translate(J.x,y);c.scale(k,k);c.fillStyle='#FBBF24';c.beginPath();c.moveTo(-3.5,9);c.lineTo(0,quieto?15:14+Math.random()*7);c.lineTo(3.5,9);c.fill();c.fillStyle=C.vio;c.beginPath();c.moveTo(0,-15);c.lineTo(14,11);c.lineTo(0,5);c.fill();c.fillStyle=C.cy;c.beginPath();c.moveTo(0,-15);c.lineTo(-14,11);c.lineTo(0,5);c.fill();c.restore()}
+function paso(dt){const s=J.ps*.8,vel=J.W*.75*dt;
+ if(auto&&!J.fin){const o=J.cel.filter(c=>c.v).sort((a,b)=>a.x-b.x||b.y-a.y)[0],ox=o.x+s/2;J.mx=ox;if(Math.abs(J.x-ox)<1&&!J.b.length)dispara()}
+ if(tecla.i)J.mx=J.x-vel;if(tecla.d)J.mx=J.x+vel;J.mx=Math.max(12,Math.min(J.W-12,J.mx));const di=J.mx-J.x;J.x+=Math.abs(di)<vel?di:Math.sign(di)*vel;
+ for(const b of J.b){const y0=b.y;b.y-=430*dt;const h=J.cel.filter(q=>q.v&&b.x>=q.x-3&&b.x<=q.x+s+3&&y0>=q.y&&b.y<=q.y+s).sort((a,b)=>b.y-a.y)[0];if(h){b.y=-99;h.v--;if(!quieto)for(let i=0;i<9;i++)J.e.push({x:h.x+s/2,y:h.y+s/2,vx:(Math.random()-.5)*150,vy:(Math.random()-.5)*150,l:1,c:LV[R.dataset.tema][h.n]});if(!h.v||!auto)marca()}}
+ J.b=J.b.filter(b=>b.y>-20);J.e=J.e.filter(e=>(e.x+=e.vx*dt,e.y+=e.vy*dt,(e.l-=dt*2)>0));
+ if(J.fin&&auto){J.t+=dt;if(J.t>3)armar()}}
+let nvis=false,nt=0;new IntersectionObserver(e=>{nvis=e[0].isIntersecting}).observe(nv);
+function nb(ms){const dt=Math.min(.05,(ms-nt)/1000);nt=ms;if(nvis){paso(dt);dn(dt)}requestAnimationFrame(nb)}
+const nx=e=>{const b=nv.getBoundingClientRect();return e.clientX-b.left};
+nv.onpointermove=e=>{mando();J.mx=nx(e)};nv.onpointerdown=e=>{mando();J.mx=J.x=nx(e);if(J.fin)armar();else dispara()};
+nv.onkeydown=e=>{const k=e.key;if(k=='ArrowLeft'||k=='ArrowRight'||k==' '){e.preventDefault();mando();if(k==' ')J.fin?armar():dispara();else tecla[k=='ArrowLeft'?'i':'d']=true}};nv.onkeyup=e=>{if(e.key=='ArrowLeft')tecla.i=false;if(e.key=='ArrowRight')tecla.d=false};nv.onblur=()=>{tecla={}};
+[['#izq','i'],['#der','d']].forEach(([s,k])=>{const b=$(s);b.onpointerdown=()=>{mando();tecla[k]=true};b.onpointerup=b.onpointerleave=b.onpointercancel=()=>{tecla[k]=false};b.onclick=e=>{if(!e.detail){mando();J.mx=J.x+(k=='i'?-1:1)*J.ps}}});
+$('#fuego').onclick=()=>{mando();J.fin?armar():dispara()};$('#otra').onclick=()=>{armar()};
+let aw=0;new ResizeObserver(()=>{if(Math.abs(nv.clientWidth-aw)>4){aw=nv.clientWidth;armar()}}).observe(nv);
 /* inicio */
 let t0='oscuro';try{t0=localStorage.tema||(matchMedia('(prefers-color-scheme:light)').matches?'claro':'oscuro')}catch(e){}
 tema(t0=='claro'?'claro':'oscuro');corre('sobre');di(m('Escribe «ayuda» o usa los botones de abajo.'));sal.scrollTop=0;
 if(quieto)pinta(0);else requestAnimationFrame(bucle);
+aw=nv.clientWidth;armar();requestAnimationFrame(nb);
+if(location.protocol.startsWith('http'))fetch('datos/contribuciones.json').then(r=>r.ok?r.json():null).then(d=>{if(d?.semanas){DC=d;armar()}}).catch(()=>{});
 </script>
 </body></html>

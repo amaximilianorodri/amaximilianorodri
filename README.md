@@ -194,6 +194,19 @@ Simulaciones e historias interactivas para entrenar habilidades antes de necesit
 
 **<img src="assets/iconos/lightbulb.svg" width="20" height="20" align="absmiddle" alt=""> Ideas que llevé a prototipo:** [MANKA+](https://www.figma.com/proto/E2MQIJzdnrB3AHdduSVq4r/Manka-3.0?node-id=22-2&starting-point-node-id=22%3A2), para organizar ollas comunes, y [LOOKMI](https://www.figma.com/make/QWhvi0W8B2Do0OfQGDDvJZ/Idea-Development-Support), para probar estilos en el avatar de tu mascota.
 
+<a name="actividad"></a>
+
+## <img src="assets/iconos/rocket.svg" width="28" height="28" align="absmiddle" alt=""> Mi actividad
+
+<a href="https://amaximilianorodri.github.io/amaximilianorodri/#contribuciones"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/nave-movil-oscuro.svg">
+  <source media="(max-width: 600px)" srcset="assets/nave-movil-claro.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/nave-oscuro.svg">
+  <img src="assets/nave-claro.svg" width="100%" alt="Calendario de contribuciones: una nave dispara a los días con actividad.">
+</picture></a>
+
+Se actualiza cada día. [Toma el control de la nave](https://amaximilianorodri.github.io/amaximilianorodri/#contribuciones).
+
 <a name="ia"></a>
 
 ## <img src="assets/iconos/sparkles.svg" width="28" height="28" align="absmiddle" alt=""> Cómo uso la inteligencia artificial

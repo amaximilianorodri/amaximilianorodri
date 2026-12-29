@@ -1,0 +1,30 @@
+name: Actualizar contribuciones
+
+on:
+  schedule:
+    - cron: '17 11 * * *' # 6:17 a. m. en Perú
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/contribuciones.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Guardar si hubo cambios
+        run: |
+          git add datos assets/nave*.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Actualiza las contribuciones"
+          git push
