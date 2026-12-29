@@ -2,8 +2,11 @@ name: Actualizar contribuciones
 
 on:
   schedule:
-    - cron: '17 11 * * *' # 6:17 a. m. en Perú
+    - cron: '17 * * * *' # cada hora
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/contribuciones.mjs, .github/workflows/contribuciones.yml]
 
 permissions:
   contents: write
@@ -19,7 +22,7 @@ jobs:
           node-version: 22
       - run: node scripts/contribuciones.mjs
         env:
-          GITHUB_TOKEN: ${{ github.token }}
+          ACTUALIZAR: '1'
       - name: Guardar si hubo cambios
         run: |
           git add datos assets/nave*.svg

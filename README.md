@@ -1,8 +1,4 @@
-<p align="center"><a href="https://amaximilianorodri.github.io/amaximilianorodri/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="dark-movil.svg"><source media="(max-width: 600px)" srcset="light-movil.svg"><source media="(prefers-color-scheme: dark)" srcset="dark.svg"><img src="light.svg" width="100%" alt="Amparito Maximiliano Rodríguez. Procesos, datos y software con IA. Retrato dibujado con caracteres de código."></picture></a></p>
-
-<p align="center">
-<a href="https://amaximilianorodri.github.io/amaximilianorodri/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/interactivo-oscuro.svg"><img src="assets/botones/interactivo-claro.svg" height="42" alt="Abrir la versión interactiva"></picture></a>
-</p>
+<p align="center"><a href="#proyectos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tarjeta-oscuro.svg"><img src="assets/tarjeta-claro.svg" width="760" alt="Amparito Maximiliano Rodríguez. Procesos, datos y software con IA. Retrato dibujado con caracteres de código."></picture></a></p>
 
 <p align="center">
 <a href="#gestion"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/botones/gestion-oscuro.svg"><img src="assets/botones/gestion-claro.svg" height="42" alt="Gestión"></picture></a>
@@ -30,8 +26,6 @@ Me interesa entender por qué un proceso se traba y construir algo que lo haga m
 ## <img src="assets/iconos/kanban.svg" width="28" height="28" align="absmiddle" alt=""> Cómo llevo un proyecto
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/ruta-movil-oscuro.svg">
-  <source media="(max-width: 600px)" srcset="assets/ruta-movil-claro.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/ruta-oscuro.svg">
   <img src="assets/ruta-claro.svg" width="100%" alt="Entender, planificar, construir, probar y entregar. Si la prueba falla, se vuelve a construir.">
 </picture>
@@ -193,9 +187,9 @@ Simulaciones e historias interactivas para entrenar habilidades antes de necesit
 
 ## <img src="assets/iconos/rocket.svg" width="28" height="28" align="absmiddle" alt=""> Mi actividad
 
-<p align="center"><a href="https://amaximilianorodri.github.io/amaximilianorodri/#contribuciones"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/nave-movil-oscuro.svg"><source media="(max-width: 600px)" srcset="assets/nave-movil-claro.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/nave-oscuro.svg"><img src="assets/nave-claro.svg" width="100%" alt="Calendario de contribuciones: una nave dispara a los días con actividad."></picture></a></p>
+<p align="center"><a href="#actividad"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nave-oscuro.svg"><img src="assets/nave-claro.svg" width="100%" alt="Calendario de contribuciones: una nave dispara a los días con actividad."></picture></a></p>
 
-Se actualiza cada día. [Toma el control de la nave](https://amaximilianorodri.github.io/amaximilianorodri/#contribuciones).
+Se actualiza cada hora con el mismo contador de mi perfil.
 
 <a name="ia"></a>
 

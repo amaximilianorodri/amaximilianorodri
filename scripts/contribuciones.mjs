@@ -1,28 +1,33 @@
 // Genera la nave animada del perfil a partir del calendario de contribuciones.
-// Con GITHUB_TOKEN consulta los datos actuales; sin él usa datos/contribuciones.json.
+// Con ACTUALIZAR=1 lee el calendario público, el mismo que muestra el perfil;
+// sin esa variable usa datos/contribuciones.json.
 import { readFile, writeFile } from 'node:fs/promises';
 
 const USUARIO = 'amaximilianorodri';
 const ARCHIVO = 'datos/contribuciones.json';
-const NIVEL = { NONE: 0, FIRST_QUARTILE: 1, SECOND_QUARTILE: 2, THIRD_QUARTILE: 3, FOURTH_QUARTILE: 4 };
 
-async function consultar(token) {
-  const query = `query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date weekday contributionLevel}}}}}}`;
-  const r = await fetch('https://api.github.com/graphql', {
-    method: 'POST',
-    headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ query, variables: { u: USUARIO } }),
-  });
+export function leer(html) {
+  const total = html.match(/([\d,.]+)\s+contributions?\s+in\s+the\s+last\s+year/i);
+  const dias = [];
+  for (const [td] of html.matchAll(/<td\b[^>]*\bdata-date=[^>]*>/g)) {
+    const fecha = td.match(/data-date="(\d{4}-\d\d-\d\d)"/)?.[1], nivel = td.match(/data-level="([0-4])"/)?.[1];
+    if (fecha && nivel) dias.push([fecha, Number(nivel)]);
+  }
+  if (!total || dias.length < 360) throw new Error(`Calendario no reconocido (${dias.length} días)`);
+  dias.sort((a, b) => a[0].localeCompare(b[0]));
+  const semanas = [];
+  for (const [fecha, nivel] of dias) {
+    const d = new Date(`${fecha}T00:00:00Z`).getUTCDay();
+    if (d === 0 || !semanas.length) semanas.push([]);
+    semanas.at(-1)[d] = nivel;
+  }
+  return { total: Number(total[1].replace(/[,.]/g, '')), desde: dias[0][0], semanas: semanas.map((s) => Array.from(s, (x) => x ?? null)) };
+}
+
+async function consultar() {
+  const r = await fetch(`https://github.com/users/${USUARIO}/contributions`, { headers: { 'Accept-Language': 'en-US' } });
   if (!r.ok) throw new Error(`GitHub respondió ${r.status}`);
-  const j = await r.json();
-  const cal = j.data?.user?.contributionsCollection?.contributionCalendar;
-  if (!cal) throw new Error(JSON.stringify(j.errors ?? j));
-  const semanas = cal.weeks.map((w) => {
-    const dias = [];
-    for (const d of w.contributionDays) dias[d.weekday] = NIVEL[d.contributionLevel];
-    return Array.from(dias, (x) => x ?? null);
-  });
-  return { total: cal.totalContributions, desde: cal.weeks[0].contributionDays[0].date, semanas };
+  return leer(await r.text());
 }
 
 const TEMAS = {
@@ -76,11 +81,10 @@ ${extra}
 </svg>\n`;
 }
 
-const token = process.env.GITHUB_TOKEN;
-const datos = token ? await consultar(token) : JSON.parse(await readFile(ARCHIVO, 'utf8'));
-if (token) await writeFile(ARCHIVO, JSON.stringify(datos));
+const actualizar = process.env.ACTUALIZAR === '1';
+const datos = actualizar ? await consultar() : JSON.parse(await readFile(ARCHIVO, 'utf8'));
+if (actualizar) await writeFile(ARCHIVO, JSON.stringify(datos));
 for (const t of Object.keys(TEMAS)) {
   await writeFile(`assets/nave-${t}.svg`, dibujar(datos, t, 53, 840));
-  await writeFile(`assets/nave-movil-${t}.svg`, dibujar(datos, t, 26, 420));
 }
 console.log(`${datos.total} contribuciones, ${datos.semanas.flat().filter(Boolean).length} días activos`);
