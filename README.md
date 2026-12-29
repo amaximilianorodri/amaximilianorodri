@@ -2,7 +2,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="dark-movil.svg">
   <source media="(max-width: 600px)" srcset="light-movil.svg">
   <source media="(prefers-color-scheme: dark)" srcset="dark.svg">
-  <img src="light.svg" width="100%" alt="Amparito Maximiliano Rodríguez. Procesos, datos y software con IA. Una persona rema un caballito de totora sobre un mar hecho de código.">
+  <img src="light.svg" width="100%" alt="Amparito Maximiliano Rodríguez. Procesos, datos y software con IA. Retrato dibujado con caracteres de código.">
 </picture></a>
 
 <p align="center">
